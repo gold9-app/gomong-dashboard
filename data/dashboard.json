@@ -1,20 +1,20 @@
 {
- "collectedAt": "2026-11-30T00:33:55.327Z",
- "collectedAtText": "2026-11-30 09:33",
+ "collectedAt": "2026-11-30T01:27:11.076Z",
+ "collectedAtText": "2026-11-30 10:27",
  "blogId": "rmarn99",
  "blogUrl": "https://blog.naver.com/rmarn99",
  "blogName": "고몽이의 TCG 센터",
  "reopenedAt": "2026-09-21",
  "previousBlogId": "gold_ggu",
- "elapsedMs": 19860,
+ "elapsedMs": 21341,
  "errors": [],
  "summary": {
   "publicCount": 229,
-  "queueCount": 5,
-  "totalCount": 234,
-  "todayCv": 127,
+  "queueCount": 17,
+  "totalCount": 246,
+  "todayCv": 147,
   "yesterdayCv": 991,
-  "todayVisitor": 116,
+  "todayVisitor": 134,
   "buddyCount": 468,
   "citations": {
    "cumulative": 372225,
@@ -28,7 +28,7 @@
   "v5Pending": 0,
   "probeFail": 0,
   "searchOff": 0,
-  "totalReadCount": 61922,
+  "totalReadCount": 61942,
   "notIndexed48": 20,
   "indexRatio48": 91
  },
@@ -2938,7 +2938,7 @@
    "url": "https://blog.naver.com/rmarn99/224438746065",
    "openType": "2",
    "searchYn": true,
-   "readCount": 249,
+   "readCount": 250,
    "commentCount": 2,
    "unanswered": 0,
    "v5": true,
@@ -2975,7 +2975,7 @@
    "url": "https://blog.naver.com/rmarn99/224438747261",
    "openType": "2",
    "searchYn": true,
-   "readCount": 668,
+   "readCount": 669,
    "commentCount": 3,
    "unanswered": 0,
    "v5": true,
@@ -3160,7 +3160,7 @@
    "url": "https://blog.naver.com/rmarn99/224440350267",
    "openType": "2",
    "searchYn": true,
-   "readCount": 4447,
+   "readCount": 4448,
    "commentCount": 4,
    "unanswered": 0,
    "v5": true,
@@ -4272,7 +4272,7 @@
    "url": "https://blog.naver.com/rmarn99/224448112592",
    "openType": "2",
    "searchYn": true,
-   "readCount": 1044,
+   "readCount": 1045,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -5345,7 +5345,7 @@
    "url": "https://blog.naver.com/rmarn99/224461951127",
    "openType": "2",
    "searchYn": true,
-   "readCount": 428,
+   "readCount": 431,
    "commentCount": 4,
    "unanswered": 0,
    "v5": true,
@@ -6529,7 +6529,7 @@
    "url": "https://blog.naver.com/rmarn99/224469995613",
    "openType": "2",
    "searchYn": true,
-   "readCount": 236,
+   "readCount": 237,
    "commentCount": 2,
    "unanswered": 0,
    "v5": true,
@@ -6936,7 +6936,7 @@
    "url": "https://blog.naver.com/rmarn99/224473984999",
    "openType": "2",
    "searchYn": true,
-   "readCount": 107,
+   "readCount": 108,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -7676,7 +7676,7 @@
    "url": "https://blog.naver.com/rmarn99/224478768232",
    "openType": "2",
    "searchYn": true,
-   "readCount": 80,
+   "readCount": 81,
    "commentCount": 4,
    "unanswered": 0,
    "v5": true,
@@ -7824,7 +7824,7 @@
    "url": "https://blog.naver.com/rmarn99/224483062634",
    "openType": "2",
    "searchYn": true,
-   "readCount": 159,
+   "readCount": 160,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -7972,7 +7972,7 @@
    "url": "https://blog.naver.com/rmarn99/224483071151",
    "openType": "2",
    "searchYn": true,
-   "readCount": 114,
+   "readCount": 115,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -8046,7 +8046,7 @@
    "url": "https://blog.naver.com/rmarn99/224483074858",
    "openType": "2",
    "searchYn": true,
-   "readCount": 39,
+   "readCount": 40,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -8120,7 +8120,7 @@
    "url": "https://blog.naver.com/rmarn99/224483079810",
    "openType": "2",
    "searchYn": true,
-   "readCount": 187,
+   "readCount": 190,
    "commentCount": 3,
    "unanswered": 1,
    "v5": true,
@@ -8342,7 +8342,7 @@
    "url": "https://blog.naver.com/rmarn99/224494915374",
    "openType": "2",
    "searchYn": true,
-   "readCount": 22,
+   "readCount": 23,
    "commentCount": 1,
    "unanswered": 1,
    "v5": true,
@@ -8416,7 +8416,7 @@
    "url": "https://blog.naver.com/rmarn99/224494918051",
    "openType": "2",
    "searchYn": true,
-   "readCount": 16,
+   "readCount": 18,
    "commentCount": 1,
    "unanswered": 1,
    "v5": true,
@@ -8453,7 +8453,7 @@
    "url": "https://blog.naver.com/rmarn99/224494919643",
    "openType": "2",
    "searchYn": true,
-   "readCount": 3,
+   "readCount": 4,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -8619,6 +8619,258 @@
     "mTabRank": null
    },
    "indexed": true
+  },
+  {
+   "no": 244,
+   "logNo": "224497861492",
+   "title": "포켓몬 크록스 피카츄 클로그 124,000원, 신상 8종 가격과 코드",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 굿즈·이벤트",
+   "keyword": "포켓몬 크록스 (홈판)",
+   "publishedText": "2026-12-02 07:20",
+   "postDate": 1796163600000,
+   "url": "https://blog.naver.com/rmarn99/224497861492",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 245,
+   "logNo": "224497863671",
+   "title": "포켓몬 종류 1,025마리 세대별 정리, 공식 도감으로 센 숫자",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 게임·신작 소식",
+   "keyword": "포켓몬 종류",
+   "publishedText": "2026-12-02 12:40",
+   "postDate": 1796182800000,
+   "url": "https://blog.naver.com/rmarn99/224497863671",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 246,
+   "logNo": "224497865929",
+   "title": "포켓몬카드 변환의가면 SAR AR 카드 모음, 6장과 12장 도감",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 카드 신제품·개봉기",
+   "keyword": "변환의가면 SAR",
+   "publishedText": "2026-12-02 19:30",
+   "postDate": 1796207400000,
+   "url": "https://blog.naver.com/rmarn99/224497865929",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 247,
+   "logNo": "224497868232",
+   "title": "포켓몬 다마고치 LCD 파트너즈 109,900원, 12월 3일 발송",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 굿즈·이벤트",
+   "keyword": "포켓몬 다마고치 (홈판)",
+   "publishedText": "2026-12-03 07:40",
+   "postDate": 1796251200000,
+   "url": "https://blog.naver.com/rmarn99/224497868232",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 248,
+   "logNo": "224497871652",
+   "title": "포켓몬 문구세트 입학 선물 3가지, 13종 32,800원과 구디백까지",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 굿즈·이벤트",
+   "keyword": "포켓몬 문구세트 (구매형)",
+   "publishedText": "2026-12-03 12:30",
+   "postDate": 1796268600000,
+   "url": "https://blog.naver.com/rmarn99/224497871652",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 249,
+   "logNo": "224497873784",
+   "title": "포켓몬 이브이 진화 8종 조건 정리, 공식 도감과 카드로 확인한 표",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 게임·신작 소식",
+   "keyword": "이브이 진화",
+   "publishedText": "2026-12-03 19:20",
+   "postDate": 1796293200000,
+   "url": "https://blog.naver.com/rmarn99/224497873784",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 250,
+   "logNo": "224497875897",
+   "title": "포켓몬 포코피아 패스 2탄 12월 9일, 39,900원과 추가 내용",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 게임·신작 소식",
+   "keyword": "포켓몬 포코피아 (홈판)",
+   "publishedText": "2026-12-04 07:30",
+   "postDate": 1796337000000,
+   "url": "https://blog.naver.com/rmarn99/224497875897",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 251,
+   "logNo": "224497877981",
+   "title": "포켓몬 슬립 12월 이벤트 4가지, 뉴 문 데이 8일과 스킬 위크",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 게임·신작 소식",
+   "keyword": "포켓몬 슬립",
+   "publishedText": "2026-12-04 12:20",
+   "postDate": 1796354400000,
+   "url": "https://blog.naver.com/rmarn99/224497877981",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 252,
+   "logNo": "224497879855",
+   "title": "포켓몬빵 30주년 띠부씰 1013종, 빵 13종 종류와 출시일 정리",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 굿즈·이벤트",
+   "keyword": "포켓몬 띠부씰",
+   "publishedText": "2026-12-04 19:40",
+   "postDate": 1796380800000,
+   "url": "https://blog.naver.com/rmarn99/224497879855",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 253,
+   "logNo": "224497882092",
+   "title": "포켓몬 GO 챔피언스 콜라보 12월 8일, 전설 레이드 8종과 보너스",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 게임·신작 소식",
+   "keyword": "포켓몬고 챔피언스 콜라보 (홈판)",
+   "publishedText": "2026-12-05 07:20",
+   "postDate": 1796422800000,
+   "url": "https://blog.naver.com/rmarn99/224497882092",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 254,
+   "logNo": "224497885555",
+   "title": "PSA 등급카드 케이스 3종 비교, 9,900원 12색과 슬라이드형",
+   "status": "예약",
+   "game": "공통",
+   "category": "TCG 공통·시세",
+   "keyword": "등급카드 케이스 (구매형)",
+   "publishedText": "2026-12-05 12:40",
+   "postDate": 1796442000000,
+   "url": "https://blog.naver.com/rmarn99/224497885555",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
+  },
+  {
+   "no": 255,
+   "logNo": "224497887650",
+   "title": "포켓몬 화석 박물관 광주 12월 19일 개막, 입장료와 사전예약 확인",
+   "status": "예약",
+   "game": "포켓몬",
+   "category": "포켓몬 굿즈·이벤트",
+   "keyword": "포켓몬 화석 박물관",
+   "publishedText": "2026-12-05 19:30",
+   "postDate": 1796466600000,
+   "url": "https://blog.naver.com/rmarn99/224497887650",
+   "searchYn": null,
+   "readCount": 0,
+   "commentCount": 0,
+   "unanswered": 0,
+   "v5": false,
+   "relatedLinksPending": false,
+   "priceUpdate": null,
+   "rank": null,
+   "aiCited": false
   }
  ],
  "queue": [
@@ -8656,6 +8908,90 @@
    "postDate": 1796121600000,
    "postDateText": "2026-12-01 19:40",
    "addDate": 1795773045137
+  },
+  {
+   "logNo": "224497861492",
+   "title": "포켓몬 크록스 피카츄 클로그 124,000원, 신상 8종 가격과 코드",
+   "postDate": 1796163600000,
+   "postDateText": "2026-12-02 07:20",
+   "addDate": 1796000871195
+  },
+  {
+   "logNo": "224497863671",
+   "title": "포켓몬 종류 1,025마리 세대별 정리, 공식 도감으로 센 숫자",
+   "postDate": 1796182800000,
+   "postDateText": "2026-12-02 12:40",
+   "addDate": 1796000957391
+  },
+  {
+   "logNo": "224497865929",
+   "title": "포켓몬카드 변환의가면 SAR AR 카드 모음, 6장과 12장 도감",
+   "postDate": 1796207400000,
+   "postDateText": "2026-12-02 19:30",
+   "addDate": 1796001050039
+  },
+  {
+   "logNo": "224497868232",
+   "title": "포켓몬 다마고치 LCD 파트너즈 109,900원, 12월 3일 발송",
+   "postDate": 1796251200000,
+   "postDateText": "2026-12-03 07:40",
+   "addDate": 1796001142354
+  },
+  {
+   "logNo": "224497871652",
+   "title": "포켓몬 문구세트 입학 선물 3가지, 13종 32,800원과 구디백까지",
+   "postDate": 1796268600000,
+   "postDateText": "2026-12-03 12:30",
+   "addDate": 1796001281613
+  },
+  {
+   "logNo": "224497873784",
+   "title": "포켓몬 이브이 진화 8종 조건 정리, 공식 도감과 카드로 확인한 표",
+   "postDate": 1796293200000,
+   "postDateText": "2026-12-03 19:20",
+   "addDate": 1796001363273
+  },
+  {
+   "logNo": "224497875897",
+   "title": "포켓몬 포코피아 패스 2탄 12월 9일, 39,900원과 추가 내용",
+   "postDate": 1796337000000,
+   "postDateText": "2026-12-04 07:30",
+   "addDate": 1796001453598
+  },
+  {
+   "logNo": "224497877981",
+   "title": "포켓몬 슬립 12월 이벤트 4가지, 뉴 문 데이 8일과 스킬 위크",
+   "postDate": 1796354400000,
+   "postDateText": "2026-12-04 12:20",
+   "addDate": 1796001537875
+  },
+  {
+   "logNo": "224497879855",
+   "title": "포켓몬빵 30주년 띠부씰 1013종, 빵 13종 종류와 출시일 정리",
+   "postDate": 1796380800000,
+   "postDateText": "2026-12-04 19:40",
+   "addDate": 1796001619893
+  },
+  {
+   "logNo": "224497882092",
+   "title": "포켓몬 GO 챔피언스 콜라보 12월 8일, 전설 레이드 8종과 보너스",
+   "postDate": 1796422800000,
+   "postDateText": "2026-12-05 07:20",
+   "addDate": 1796001709159
+  },
+  {
+   "logNo": "224497885555",
+   "title": "PSA 등급카드 케이스 3종 비교, 9,900원 12색과 슬라이드형",
+   "postDate": 1796442000000,
+   "postDateText": "2026-12-05 12:40",
+   "addDate": 1796001846673
+  },
+  {
+   "logNo": "224497887650",
+   "title": "포켓몬 화석 박물관 광주 12월 19일 개막, 입장료와 사전예약 확인",
+   "postDate": 1796466600000,
+   "postDateText": "2026-12-05 19:30",
+   "addDate": 1796001932366
   }
  ],
  "comments": [
@@ -10064,10 +10400,10 @@
   "dailyCv": [
    {
     "date": "2026-11-30",
-    "total": 127,
-    "friend": 3,
+    "total": 147,
+    "friend": 4,
     "follow": 0,
-    "etc": 124
+    "etc": 143
    },
    {
     "date": "2026-11-29",
@@ -10170,23 +10506,23 @@
   ],
   "today": {
    "date": "2026-11-30",
-   "utime": "2026-11-30T09:33:42",
+   "utime": "2026-11-30T10:26:56",
    "dashboard": {
     "dailyComment": 0,
     "dailyPlayCount": "0",
-    "dailyCv": 127,
+    "dailyCv": 147,
     "dailyLike": 5,
-    "dailyCommentUtime": "2026-11-30T09:33:42",
-    "dailyRelationDeltaUtime": "2026-11-30T09:33:42",
+    "dailyCommentUtime": "2026-11-30T10:26:56",
+    "dailyRelationDeltaUtime": "2026-11-30T10:26:57",
     "dailyRelationDelta": 0,
     "isToday": true,
-    "dailyLikeUtime": "2026-11-30T09:33:42",
-    "dailyCvUtime": "2026-11-30T09:33:42"
+    "dailyLikeUtime": "2026-11-30T10:26:56",
+    "dailyCvUtime": "2026-11-30T10:26:56"
    },
    "dailyCv": [
     {
      "date": "2026-11-30",
-     "cv": 127
+     "cv": 147
     },
     {
      "date": "2026-11-29",
@@ -10248,211 +10584,216 @@
    "rankCv": [
     {
      "rank": 1,
-     "cv": 8,
+     "cv": 9,
      "title": "포켓몬카드 스타트덱100 배틀컬렉션 구성, 9,000원 덱 100종",
      "logNo": "224483062634",
      "createDate": "2026.11.24. 07:40"
     },
     {
-     "rank": 2,
-     "cv": 6,
+     "rank": 1,
+     "cv": 9,
      "title": "포켓몬카드 30주년 정가 제품 5종, 팩 3,500원부터 박스까지",
      "logNo": "224483079810",
      "createDate": "2026.11.26. 19:40"
     },
     {
      "rank": 3,
-     "cv": 5,
-     "title": "포켓몬카드 아트박스 판매 확인, 공식 자판기 0곳과 온라인몰 3건",
-     "logNo": "224465661513",
-     "createDate": "2026.11.11. 19:40"
-    },
-    {
-     "rank": 3,
-     "cv": 5,
+     "cv": 6,
      "title": "포켓몬카드 메가리자몽X ex 카드 종류 5가지, 번호와 수록 팩 정리",
      "logNo": "224469995613",
      "createDate": "2026.11.15. 12:20"
     },
     {
      "rank": 3,
-     "cv": 5,
+     "cv": 6,
      "title": "포켓몬카드 서울 카드쇼 12월, 성수 TCG 콘 4일부터 6일 일정",
      "logNo": "224483071151",
      "createDate": "2026.11.25. 12:40"
     },
     {
      "rank": 3,
+     "cv": 6,
+     "title": "포켓몬카드 초전브레이커 SAR AR 카드 모음, 6장과 12장 도감",
+     "logNo": "224494918051",
+     "createDate": "2026.11.29. 19:40"
+    },
+    {
+     "rank": 6,
      "cv": 5,
-     "title": "포켓몬카드 코리안리그 시즌2 부산, 12월 19일 참가 신청과 일정",
-     "logNo": "224494916535",
-     "createDate": "2026.11.29. 12:20"
+     "title": "포켓몬카드 아트박스 판매 확인, 공식 자판기 0곳과 온라인몰 3건",
+     "logNo": "224465661513",
+     "createDate": "2026.11.11. 19:40"
     }
    ],
    "referer": [
     {
      "name": "네이버 통합검색_모바일",
-     "cv": 79,
-     "pct": 66.9
+     "cv": 87,
+     "pct": 64
     },
     {
      "name": "네이버 메인_모바일_홈판",
-     "cv": 18,
-     "pct": 15.3
+     "cv": 22,
+     "pct": 16.2
     },
     {
      "name": "네이버 통합검색_PC",
-     "cv": 11,
-     "pct": 9.3
+     "cv": 15,
+     "pct": 11
     },
     {
      "name": "네이버 블로그_모바일",
      "cv": 4,
-     "pct": 3.4
+     "pct": 2.9
+    },
+    {
+     "name": "네이버 메인_PC",
+     "cv": 2,
+     "pct": 1.5
     },
     {
      "name": "네이버 블로그검색_PC",
      "cv": 2,
-     "pct": 1.7
+     "pct": 1.5
     },
     {
      "name": "네이버 검색_기타",
      "cv": 1,
-     "pct": 0.8
-    },
-    {
-     "name": "네이버 메인_PC",
-     "cv": 1,
-     "pct": 0.8
+     "pct": 0.7
     },
     {
      "name": "네이버 메인_모바일",
      "cv": 1,
-     "pct": 0.8
+     "pct": 0.7
+    },
+    {
+     "name": "네이버 블로그_PC",
+     "cv": 1,
+     "pct": 0.7
     },
     {
      "name": "네이버 이미지검색_모바일",
      "cv": 1,
-     "pct": 0.8
+     "pct": 0.7
     }
    ],
    "searchQueries": [
     {
      "query": "30주년에 나오는 sar 카드가 어떻게 있어",
      "cv": 2,
-     "pct": 2.5
+     "pct": 2.3
     },
     {
      "query": "광주 포켓몬 카드게임",
      "cv": 2,
-     "pct": 2.5
+     "pct": 2.3
     },
     {
      "query": "다이소슬리브 포켓몬칻",
      "cv": 2,
-     "pct": 2.5
+     "pct": 2.3
     },
     {
      "query": "등급카드접수",
      "cv": 2,
-     "pct": 2.5
+     "pct": 2.3
     },
     {
      "query": "창원 포켓몬카드 30주년",
      "cv": 2,
-     "pct": 2.5
+     "pct": 2.3
+    },
+    {
+     "query": "12월 서울 카드쇼",
+     "cv": 1,
+     "pct": 1.1
     },
     {
      "query": "12월 커뮤 포켓몬",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "12월5일서울포켓몬",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "30주년 피카츄 카드 시세",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "3포켓 바인더",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
+    },
+    {
+     "query": "beckett express",
+     "cv": 1,
+     "pct": 1.1
     },
     {
      "query": "brg 그레이딩 인증서",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "brg 등급",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
+    },
+    {
+     "query": "cu 포켓몬카드 예약",
+     "cv": 1,
+     "pct": 1.1
     },
     {
      "query": "간사이공항 포켓몬카드",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "개굴닌지ar",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "구리시 30주년 포켓몬카드 파는곳",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "대구 포켓몬 자판기",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "도쿄 아키하바라포켓몬카드",
      "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     },
     {
      "query": "도쿄 포켓몬30년 카드 어디서 사?",
      "cv": 1,
-     "pct": 1.3
-    },
-    {
-     "query": "동탄2 포켓몬카드 정가",
-     "cv": 1,
-     "pct": 1.3
-    },
-    {
-     "query": "등급카드 케이스",
-     "cv": 1,
-     "pct": 1.3
-    },
-    {
-     "query": "루핑루이 8세",
-     "cv": 1,
-     "pct": 1.3
+     "pct": 1.1
     }
    ]
   },
   "yesterday": {
    "date": "2026-11-29",
-   "utime": "2026-11-30T08:00:36",
+   "utime": "2026-11-30T10:26:57",
    "dashboard": {
     "dailyComment": 3,
     "dailyPlayCount": "0",
     "dailyCv": 991,
     "dailyLike": 32,
-    "dailyCommentUtime": "2026-11-30T08:00:36",
-    "dailyRelationDeltaUtime": "2026-11-30T08:00:36",
+    "dailyCommentUtime": "2026-11-30T10:26:57",
+    "dailyRelationDeltaUtime": "2026-11-30T10:26:57",
     "dailyRelationDelta": 0,
     "isToday": false,
-    "dailyLikeUtime": "2026-11-30T08:00:36",
-    "dailyCvUtime": "2026-11-30T08:00:36"
+    "dailyLikeUtime": "2026-11-30T10:26:57",
+    "dailyCvUtime": "2026-11-30T10:26:57"
    },
    "dailyCv": [
     {
@@ -10748,11 +11089,11 @@
  },
  "games": {
   "count": {
-   "포켓몬": 195,
+   "포켓몬": 206,
    "리프트바운드": 10,
    "원피스": 13,
    "용품": 15,
-   "공통": 1
+   "공통": 2
   },
   "target": {
    "포켓몬": 80,
@@ -39688,10 +40029,10 @@
    "last": {
     "id": "H2i5UVa8A8UxXOXd",
     "at": "2026-11-30T00:30:20.000Z",
-    "endAt": "2026-11-30T00:33:54.000Z",
+    "endAt": "2026-11-30T01:26:49.000Z",
     "runs": 20,
     "result": "running",
-    "summary": "Now let me open the blog tab and compute slots with the dashboard helpers."
+    "summary": "Now the dashboard collect + push."
    },
    "missed": false,
    "maxGapH": 96
@@ -39705,10 +40046,10 @@
    "last": {
     "id": "gltDUnMKPLjyUkuq",
     "at": "2026-11-30T00:00:20.000Z",
-    "endAt": "2026-11-30T00:33:35.000Z",
+    "endAt": "2026-11-30T00:37:11.000Z",
     "runs": 11,
-    "result": "running",
-    "summary": ""
+    "result": "ok",
+    "summary": "주간 점검 끝났어. 요약 들어간다. · ★48시간 색인 90.5% 복귀 (10/05 이후 처음)"
    },
    "missed": false,
    "maxGapH": 168
@@ -39933,7 +40274,7 @@
    "mediaEnabled": true,
    "approvedAt": "2026-10-05T02:50:13.000Z",
    "report": {
-    "at": "2026-11-30T00:33:49.931Z",
+    "at": "2026-11-30T01:27:05.742Z",
     "dataThrough": "2026-11-29",
     "start": "2026-10-31",
     "yesterday": {
@@ -40465,13 +40806,13 @@
    "selectionMonth": 1,
    "betaEnds": "2026-12"
   },
-  "at": "2026-11-30T00:33:55.327Z"
+  "at": "2026-11-30T01:27:11.076Z"
  },
  "loginOk": true,
  "preflight": "ok",
  "indexing": {
-  "at": "2026-11-30T00:34:34.397Z",
-  "checked": 14,
+  "at": "2026-11-30T01:27:18.869Z",
+  "checked": 5,
   "indexed": 207,
   "notIndexed": 20,
   "unknown": 2,
@@ -40482,7 +40823,7 @@
     "no": 54,
     "title": "포켓몬카드 시세 사이트 4곳, 조회 순서와 체결가 읽는 법",
     "game": "포켓몬",
-    "ageH": 1322,
+    "ageH": 1323,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:31.018Z",
     "firstIndexedAt": null,
@@ -40493,7 +40834,7 @@
     "no": 41,
     "title": "리프트바운드 레디언스 출시일 10월 23일, 신규 체계 3개 정리",
     "game": "리프트바운드",
-    "ageH": 1317,
+    "ageH": 1318,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:34.182Z",
     "firstIndexedAt": null,
@@ -40504,7 +40845,7 @@
     "no": 55,
     "title": "포켓몬카드 메가브레이브 힛카드 리스트, 92장과 정가 3만원 박스",
     "game": "포켓몬",
-    "ageH": 1310,
+    "ageH": 1311,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:27.604Z",
     "firstIndexedAt": null,
@@ -40515,7 +40856,7 @@
     "no": 44,
     "title": "포켓몬 팀 마스터즈 2027 서울 참가 방법, 3인 1조 접수 규칙",
     "game": "포켓몬",
-    "ageH": 1293,
+    "ageH": 1294,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:24.091Z",
     "firstIndexedAt": null,
@@ -40526,7 +40867,7 @@
     "no": 56,
     "title": "포켓몬카드 30주년 피카츄 30종 리스트, 복각 피카츄와 전종 시세",
     "game": "포켓몬",
-    "ageH": 1286,
+    "ageH": 1287,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:20.750Z",
     "firstIndexedAt": null,
@@ -40537,7 +40878,7 @@
     "no": 76,
     "title": "포켓몬카드 퓨처리스틱 박스 당첨 결제, 10월 14일 자정 마감",
     "game": "포켓몬",
-    "ageH": 1283,
+    "ageH": 1284,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:13.735Z",
     "firstIndexedAt": null,
@@ -40548,7 +40889,7 @@
     "no": 46,
     "title": "포켓몬카드 센터링 뜻, PSA 10 기준 55/45와 재는 법 4단계",
     "game": "포켓몬",
-    "ageH": 1274,
+    "ageH": 1275,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:10.335Z",
     "firstIndexedAt": null,
@@ -40559,7 +40900,7 @@
     "no": 77,
     "title": "포켓몬카드 메가브레이브 메가심포니아 일판 박스 가격과 시세 비교",
     "game": "포켓몬",
-    "ageH": 1269,
+    "ageH": 1270,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:06.979Z",
     "firstIndexedAt": null,
@@ -40570,7 +40911,7 @@
     "no": 58,
     "title": "탑로더 추천 3종 비교, 35pt 일반 UV차단 자석케이스 가격 기준",
     "game": "용품",
-    "ageH": 1262,
+    "ageH": 1263,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:04.650Z",
     "firstIndexedAt": null,
@@ -40581,7 +40922,7 @@
     "no": 59,
     "title": "포켓몬카드 30주년 박스 시세 기준, 한글판 1.9배 일본판 3.6배",
     "game": "포켓몬",
-    "ageH": 1250,
+    "ageH": 1251,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:01.235Z",
     "firstIndexedAt": null,
@@ -40592,7 +40933,7 @@
     "no": 60,
     "title": "포켓몬카드 슈링크 뜻과 확인방법, 박스 비닐 5단계와 제거 판매 이유",
     "game": "포켓몬",
-    "ageH": 1245,
+    "ageH": 1246,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:21.802Z",
     "firstIndexedAt": null,
@@ -40603,7 +40944,7 @@
     "no": 61,
     "title": "원피스카드 발매일정, EBK-04 10월 23일과 2027년 로드맵",
     "game": "원피스",
-    "ageH": 1238,
+    "ageH": 1239,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:18.368Z",
     "firstIndexedAt": null,
@@ -40614,7 +40955,7 @@
     "no": 62,
     "title": "포켓몬카드 대전 파는곳 총정리, 공식 카드샵 1곳과 자판기 8곳 위치",
     "game": "포켓몬",
-    "ageH": 1226,
+    "ageH": 1227,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:14.899Z",
     "firstIndexedAt": null,
@@ -40625,7 +40966,7 @@
     "no": 63,
     "title": "포켓몬카드 슬리브 추천 3종, 퍼펙트핏 스탠다드 탑로더용 가격 비교",
     "game": "포켓몬",
-    "ageH": 1221,
+    "ageH": 1222,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:11.516Z",
     "firstIndexedAt": null,
@@ -40636,7 +40977,7 @@
     "no": 64,
     "title": "포켓몬카드 중고거래 파는법, 당근 번개장터 수수료와 가격 정하는 순서",
     "game": "포켓몬",
-    "ageH": 1214,
+    "ageH": 1215,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:08.140Z",
     "firstIndexedAt": null,
@@ -40647,7 +40988,7 @@
     "no": 65,
     "title": "포켓몬 카드 가장 비싼 카드 가격 순위 8장, 222억 원 피카츄",
     "game": "포켓몬",
-    "ageH": 1202,
+    "ageH": 1203,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:04.675Z",
     "firstIndexedAt": null,
@@ -40658,7 +40999,7 @@
     "no": 67,
     "title": "포켓몬 카드 직구 사이트 3곳 비교, 수수료 3.5%와 관세 기준",
     "game": "포켓몬",
-    "ageH": 1190,
+    "ageH": 1191,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:01.282Z",
     "firstIndexedAt": null,
@@ -40680,7 +41021,7 @@
     "no": 148,
     "title": "포켓몬 쿠우쿠우 콜라보 키링 5종 증정, 간장종지 8,900원 정리",
     "game": "포켓몬",
-    "ageH": 756,
+    "ageH": 757,
     "indexed": false,
     "checkedAt": "2026-11-29T23:01:17.327Z",
     "firstIndexedAt": null,
@@ -40691,7 +41032,7 @@
     "no": 164,
     "title": "포켓몬 CU 빼빼로데이 굿즈, 성수 콘셉트 스토어와 30% 할인 조건",
     "game": "포켓몬",
-    "ageH": 670,
+    "ageH": 671,
     "indexed": false,
     "checkedAt": "2026-11-30T00:34:25.506Z",
     "firstIndexedAt": "2026-11-02T06:35:12.841Z",
@@ -40701,7 +41042,7 @@
   "dropped": []
  },
  "perf": {
-  "at": "2026-11-30T00:34:34.418Z",
+  "at": "2026-11-30T01:27:18.896Z",
   "rpm7": 898,
   "logDays": 44,
   "base7Date": "2026-11-23",
@@ -40713,9 +41054,9 @@
     "game": "포켓몬",
     "keyword": "포켓몬카드 30주년 정가",
     "ageD": 4,
-    "views": 187,
-    "perDay": 52.2,
-    "v7": 187,
+    "views": 190,
+    "perDay": 52.5,
+    "v7": 190,
     "v7src": "new",
     "est7": 193,
     "mBest": 8,
@@ -40732,7 +41073,7 @@
     "keyword": "포켓몬 오케스트라 (이슈)(홈판)",
     "ageD": 2,
     "views": 178,
-    "perDay": 92.1,
+    "perDay": 90.4,
     "v7": 178,
     "v7src": "new",
     "est7": 188,
@@ -40749,9 +41090,9 @@
     "game": "포켓몬",
     "keyword": "포켓몬카드 스타트덱100",
     "ageD": 6,
-    "views": 159,
+    "views": 160,
     "perDay": 26.2,
-    "v7": 159,
+    "v7": 160,
     "v7src": "new",
     "est7": 110,
     "mBest": 2,
@@ -40768,7 +41109,7 @@
     "keyword": "포켓몬카드 30주년 카드 세트 (이슈)",
     "ageD": 10,
     "views": 552,
-    "perDay": 55.6,
+    "perDay": 55.4,
     "v7": 156,
     "v7src": "log",
     "est7": 124,
@@ -40786,7 +41127,7 @@
     "keyword": "아트박스 포켓몬카드",
     "ageD": 19,
     "views": 1187,
-    "perDay": 63.9,
+    "perDay": 63.8,
     "v7": 132,
     "v7src": "log",
     "est7": 94,
@@ -40804,7 +41145,7 @@
     "keyword": "다이소 카드 바인더",
     "ageD": 11,
     "views": 297,
-    "perDay": 27.3,
+    "perDay": 27.2,
     "v7": 127,
     "v7src": "log",
     "est7": 87,
@@ -40839,9 +41180,9 @@
     "game": "포켓몬",
     "keyword": "서울 카드쇼",
     "ageD": 5,
-    "views": 114,
+    "views": 115,
     "perDay": 23.4,
-    "v7": 114,
+    "v7": 115,
     "v7src": "new",
     "est7": 75,
     "mBest": 4,
@@ -40876,7 +41217,7 @@
     "keyword": "포켓몬카드 피카츄 ex",
     "ageD": 9,
     "views": 182,
-    "perDay": 21.2,
+    "perDay": 21.1,
     "v7": 109,
     "v7src": "log",
     "est7": 84,
@@ -40912,7 +41253,7 @@
     "keyword": "영등포 포켓몬카드",
     "ageD": 16,
     "views": 268,
-    "perDay": 16.7,
+    "perDay": 16.6,
     "v7": 95,
     "v7src": "log",
     "est7": 77,
@@ -40930,7 +41271,7 @@
     "keyword": "용인 포켓몬카드",
     "ageD": 5,
     "views": 90,
-    "perDay": 17.7,
+    "perDay": 17.5,
     "v7": 90,
     "v7src": "new",
     "est7": 81,
@@ -40948,7 +41289,7 @@
     "keyword": "포켓몬카드 30주년 SAR",
     "ageD": 16,
     "views": 914,
-    "perDay": 58.6,
+    "perDay": 58.5,
     "v7": 88,
     "v7src": "log",
     "est7": 72,
@@ -40959,36 +41300,36 @@
     "grade": "top"
    },
    {
-    "logNo": "224478768232",
-    "no": 216,
-    "title": "포켓몬카드 경산 파는곳, 경북 자판기 0대와 대구 매장 7곳 동선",
-    "game": "포켓몬",
-    "keyword": "경산 포켓몬카드",
-    "ageD": 7,
-    "views": 80,
-    "perDay": 12.1,
-    "v7": 80,
-    "v7src": "new",
-    "est7": 72,
-    "mBest": 1,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 4,
-    "grade": "top"
-   },
-   {
     "logNo": "224461951127",
     "no": 153,
     "title": "포켓몬카드 박스 인기순위, 검색량으로 본 MEGA 9종 순서와 정가",
     "game": "포켓몬",
     "keyword": "포켓몬카드 박스 인기순위",
     "ageD": 24,
-    "views": 428,
-    "perDay": 17.9,
-    "v7": 79,
+    "views": 431,
+    "perDay": 18,
+    "v7": 82,
     "v7src": "log",
-    "est7": 71,
+    "est7": 74,
     "mBest": 2,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 4,
+    "grade": "top"
+   },
+   {
+    "logNo": "224478768232",
+    "no": 216,
+    "title": "포켓몬카드 경산 파는곳, 경북 자판기 0대와 대구 매장 7곳 동선",
+    "game": "포켓몬",
+    "keyword": "경산 포켓몬카드",
+    "ageD": 7,
+    "views": 81,
+    "perDay": 12.2,
+    "v7": 81,
+    "v7src": "new",
+    "est7": 73,
+    "mBest": 1,
     "pcBlog": null,
     "indexed": true,
     "comments": 4,
@@ -41019,9 +41360,9 @@
     "game": "포켓몬",
     "keyword": "포켓몬카드 롯데마트",
     "ageD": 31,
-    "views": 1044,
+    "views": 1045,
     "perDay": 33.6,
-    "v7": 76,
+    "v7": 77,
     "v7src": "log",
     "est7": 69,
     "mBest": null,
@@ -41056,7 +41397,7 @@
     "keyword": "메가브레이브 SAR",
     "ageD": 10,
     "views": 168,
-    "perDay": 17.5,
+    "perDay": 17.4,
     "v7": 73,
     "v7src": "log",
     "est7": 71,
@@ -41103,6 +41444,24 @@
     "grade": "top"
    },
    {
+    "logNo": "224469995613",
+    "no": 185,
+    "title": "포켓몬카드 메가리자몽X ex 카드 종류 5가지, 번호와 수록 팩 정리",
+    "game": "포켓몬",
+    "keyword": "메가리자몽X ex",
+    "ageD": 15,
+    "views": 237,
+    "perDay": 15.9,
+    "v7": 63,
+    "v7src": "log",
+    "est7": 57,
+    "mBest": 13,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 2,
+    "grade": "top"
+   },
+   {
     "logNo": "224478745213",
     "no": 205,
     "title": "포켓몬카드 하남 파는곳, 공식 자판기 4대와 구리 카드샵 동선",
@@ -41139,24 +41498,6 @@
     "grade": "top"
    },
    {
-    "logNo": "224469995613",
-    "no": 185,
-    "title": "포켓몬카드 메가리자몽X ex 카드 종류 5가지, 번호와 수록 팩 정리",
-    "game": "포켓몬",
-    "keyword": "메가리자몽X ex",
-    "ageD": 15,
-    "views": 236,
-    "perDay": 15.9,
-    "v7": 62,
-    "v7src": "log",
-    "est7": 56,
-    "mBest": 13,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 2,
-    "grade": "top"
-   },
-   {
     "logNo": "224453851436",
     "no": 132,
     "title": "포켓몬카드 포항 파는곳, 경북 공식 자판기 0대와 대구 울산 매장",
@@ -41182,7 +41523,7 @@
     "keyword": "어비스아이 AR",
     "ageD": 6,
     "views": 58,
-    "perDay": 10.4,
+    "perDay": 10.3,
     "v7": 58,
     "v7src": "new",
     "est7": 52,
@@ -41236,7 +41577,7 @@
     "keyword": "제주 포켓몬카드",
     "ageD": 27,
     "views": 270,
-    "perDay": 10.2,
+    "perDay": 10.1,
     "v7": 51,
     "v7src": "log",
     "est7": 46,
@@ -41319,6 +41660,24 @@
     "grade": "top"
    },
    {
+    "logNo": "224473984999",
+    "no": 196,
+    "title": "포켓몬카드 군산 파는곳, 롯데몰 공식 자판기 1대와 전주 4대 동선",
+    "game": "포켓몬",
+    "keyword": "군산 포켓몬카드",
+    "ageD": 12,
+    "views": 108,
+    "perDay": 8.9,
+    "v7": 47,
+    "v7src": "log",
+    "est7": 42,
+    "mBest": 1,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
     "logNo": "224453848032",
     "no": 130,
     "title": "포켓몬카드 부천 파는곳, 공식 자판기 3대 위치와 가까운 공식 카드샵",
@@ -41334,24 +41693,6 @@
     "pcBlog": null,
     "indexed": true,
     "comments": 2,
-    "grade": "top"
-   },
-   {
-    "logNo": "224473984999",
-    "no": 196,
-    "title": "포켓몬카드 군산 파는곳, 롯데몰 공식 자판기 1대와 전주 4대 동선",
-    "game": "포켓몬",
-    "keyword": "군산 포켓몬카드",
-    "ageD": 12,
-    "views": 107,
-    "perDay": 8.9,
-    "v7": 46,
-    "v7src": "log",
-    "est7": 41,
-    "mBest": 1,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 0,
     "grade": "top"
    },
    {
@@ -41434,7 +41775,7 @@
     "keyword": "에브이 블래키 추첨 (이슈)",
     "ageD": 3,
     "views": 43,
-    "perDay": 16,
+    "perDay": 15.8,
     "v7": 43,
     "v7src": "new",
     "est7": 39,
@@ -41487,11 +41828,11 @@
     "game": "포켓몬",
     "keyword": "포켓몬카드 이브이 ex",
     "ageD": 4,
-    "views": 39,
-    "perDay": 9.5,
-    "v7": 39,
+    "views": 40,
+    "perDay": 9.7,
+    "v7": 40,
     "v7src": "new",
-    "est7": 35,
+    "est7": 36,
     "mBest": 2,
     "pcBlog": null,
     "indexed": true,
@@ -41506,7 +41847,7 @@
     "keyword": "포켓몬카드 니힐제로",
     "ageD": 29,
     "views": 522,
-    "perDay": 18.1,
+    "perDay": 18,
     "v7": 35,
     "v7src": "log",
     "est7": 31,
@@ -41542,7 +41883,7 @@
     "keyword": "포켓몬카드 갸라도스",
     "ageD": 7,
     "views": 43,
-    "perDay": 6.1,
+    "perDay": 6,
     "v7": 35,
     "v7src": "log",
     "est7": 31,
@@ -41578,7 +41919,7 @@
     "keyword": "BRG 감사제 (이슈)",
     "ageD": 14,
     "views": 157,
-    "perDay": 11.3,
+    "perDay": 11.2,
     "v7": 34,
     "v7src": "log",
     "est7": 31,
@@ -41722,7 +42063,7 @@
     "keyword": "울산 포켓몬카드",
     "ageD": 37,
     "views": 297,
-    "perDay": 8.1,
+    "perDay": 8,
     "v7": 31,
     "v7src": "log",
     "est7": 28,
@@ -41794,7 +42135,7 @@
     "keyword": "포켓몬카드 루기아",
     "ageD": 9,
     "views": 47,
-    "perDay": 5.2,
+    "perDay": 5.1,
     "v7": 30,
     "v7src": "log",
     "est7": 27,
@@ -41884,7 +42225,7 @@
     "keyword": "포켓몬 꽃다발 (구매형)",
     "ageD": 2,
     "views": 28,
-    "perDay": 17.6,
+    "perDay": 17.3,
     "v7": 28,
     "v7src": "new",
     "est7": 25,
@@ -41920,7 +42261,7 @@
     "keyword": "포카 탑로더",
     "ageD": 9,
     "views": 43,
-    "perDay": 4.9,
+    "perDay": 4.8,
     "v7": 27,
     "v7src": "log",
     "est7": 24,
@@ -41992,7 +42333,7 @@
     "keyword": "포켓몬카드 PSA 10",
     "ageD": 26,
     "views": 163,
-    "perDay": 6.3,
+    "perDay": 6.2,
     "v7": 25,
     "v7src": "log",
     "est7": 22,
@@ -42010,7 +42351,7 @@
     "keyword": "건대 포켓몬카드",
     "ageD": 18,
     "views": 97,
-    "perDay": 5.4,
+    "perDay": 5.3,
     "v7": 25,
     "v7src": "log",
     "est7": 22,
@@ -42036,6 +42377,24 @@
     "pcBlog": null,
     "indexed": true,
     "comments": 4,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224438747261",
+    "no": 89,
+    "title": "포켓몬카드 등급 받는법 3가지, 해외 직접 접수 대행 국내 업체 비교",
+    "game": "포켓몬",
+    "keyword": "포켓몬카드 등급 받는법",
+    "ageD": 43,
+    "views": 669,
+    "perDay": 15.6,
+    "v7": 24,
+    "v7src": "log",
+    "est7": 22,
+    "mBest": 12,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 3,
     "grade": "mid"
    },
    {
@@ -42093,24 +42452,6 @@
     "grade": "mid"
    },
    {
-    "logNo": "224438747261",
-    "no": 89,
-    "title": "포켓몬카드 등급 받는법 3가지, 해외 직접 접수 대행 국내 업체 비교",
-    "game": "포켓몬",
-    "keyword": "포켓몬카드 등급 받는법",
-    "ageD": 43,
-    "views": 668,
-    "perDay": 15.6,
-    "v7": 23,
-    "v7src": "log",
-    "est7": 21,
-    "mBest": 12,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 3,
-    "grade": "mid"
-   },
-   {
     "logNo": "224457506911",
     "no": 143,
     "title": "포켓몬카드 로켓단의 영광 SAR AR 모음, 6장과 12장 그림 도감",
@@ -42126,6 +42467,24 @@
     "pcBlog": null,
     "indexed": true,
     "comments": 2,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224494915374",
+    "no": 234,
+    "title": "포켓몬 스파오 메타몽 파자마 49,900원, 담요 품절과 안대 재고",
+    "game": "포켓몬",
+    "keyword": "스파오 메타몽 (홈판)",
+    "ageD": 1,
+    "views": 23,
+    "perDay": 20.6,
+    "v7": 23,
+    "v7src": "new",
+    "est7": 21,
+    "mBest": 1,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 1,
     "grade": "mid"
    },
    {
@@ -42180,24 +42539,6 @@
     "pcBlog": null,
     "indexed": true,
     "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224494915374",
-    "no": 234,
-    "title": "포켓몬 스파오 메타몽 파자마 49,900원, 담요 품절과 안대 재고",
-    "game": "포켓몬",
-    "keyword": "스파오 메타몽 (홈판)",
-    "ageD": 1,
-    "views": 22,
-    "perDay": 20.4,
-    "v7": 22,
-    "v7src": "new",
-    "est7": 20,
-    "mBest": 1,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 1,
     "grade": "mid"
    },
    {
@@ -42316,7 +42657,7 @@
     "keyword": "포켓몬카드 30주년 뮤",
     "ageD": 49,
     "views": 754,
-    "perDay": 15.4,
+    "perDay": 15.3,
     "v7": 19,
     "v7src": "log",
     "est7": 17,
@@ -42388,7 +42729,7 @@
     "keyword": "포켓몬 가습기 (구매형)",
     "ageD": 18,
     "views": 85,
-    "perDay": 4.8,
+    "perDay": 4.7,
     "v7": 18,
     "v7src": "log",
     "est7": 16,
@@ -42424,7 +42765,7 @@
     "keyword": "포켓몬 보드게임 (구매형)",
     "ageD": 6,
     "views": 18,
-    "perDay": 3.1,
+    "perDay": 3,
     "v7": 18,
     "v7src": "new",
     "est7": 16,
@@ -42432,6 +42773,24 @@
     "pcBlog": null,
     "indexed": true,
     "comments": 2,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224494918051",
+    "no": 236,
+    "title": "포켓몬카드 초전브레이커 SAR AR 카드 모음, 6장과 12장 도감",
+    "game": "포켓몬",
+    "keyword": "초전브레이커 SAR",
+    "ageD": 1,
+    "views": 18,
+    "perDay": 18,
+    "v7": 18,
+    "v7src": "new",
+    "est7": 16,
+    "mBest": 1,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 1,
     "grade": "mid"
    },
    {
@@ -42507,24 +42866,6 @@
     "grade": "mid"
    },
    {
-    "logNo": "224494918051",
-    "no": 236,
-    "title": "포켓몬카드 초전브레이커 SAR AR 카드 모음, 6장과 12장 도감",
-    "game": "포켓몬",
-    "keyword": "초전브레이커 SAR",
-    "ageD": 1,
-    "views": 16,
-    "perDay": 16,
-    "v7": 16,
-    "v7src": "new",
-    "est7": 14,
-    "mBest": 1,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 1,
-    "grade": "mid"
-   },
-   {
     "logNo": "224494911583",
     "no": 232,
     "title": "포켓몬 GO 12월 이벤트 9개, 1일 열대낙원과 커뮤데이 이틀 날짜",
@@ -42532,7 +42873,7 @@
     "keyword": "포켓몬고 12월 이벤트 (홈판)",
     "ageD": 2,
     "views": 15,
-    "perDay": 8,
+    "perDay": 7.9,
     "v7": 15,
     "v7src": "new",
     "est7": 13,
@@ -42741,6 +43082,24 @@
     "grade": "mid"
    },
    {
+    "logNo": "224440350267",
+    "no": 94,
+    "title": "포켓몬카드 CU 30주년 입고일 10월 24일, 편의점 4사 예약법",
+    "game": "포켓몬",
+    "keyword": "CU 포켓몬카드 30주년",
+    "ageD": 41,
+    "views": 4448,
+    "perDay": 108.2,
+    "v7": 12,
+    "v7src": "log",
+    "est7": 11,
+    "mBest": 13,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 4,
+    "grade": "mid"
+   },
+   {
     "logNo": "224442287156",
     "no": 100,
     "title": "포켓몬카드 매입 방법 3가지, 매입가 정해지는 기준과 준비물 4가지",
@@ -42838,7 +43197,7 @@
     "keyword": "스피릿포지드 출시일",
     "ageD": 2,
     "views": 12,
-    "perDay": 5.7,
+    "perDay": 5.6,
     "v7": 12,
     "v7src": "new",
     "est7": 11,
@@ -42885,21 +43244,21 @@
     "grade": "mid"
    },
    {
-    "logNo": "224440350267",
-    "no": 94,
-    "title": "포켓몬카드 CU 30주년 입고일 10월 24일, 편의점 4사 예약법",
+    "logNo": "224438746065",
+    "no": 88,
+    "title": "포켓몬카드 오사카 파는곳, 포켓몬센터 2곳과 난바 카드샵 54곳 동선",
     "game": "포켓몬",
-    "keyword": "CU 포켓몬카드 30주년",
-    "ageD": 41,
-    "views": 4447,
-    "perDay": 108.2,
+    "keyword": "오사카 포켓몬카드 파는곳",
+    "ageD": 43,
+    "views": 250,
+    "perDay": 5.8,
     "v7": 11,
     "v7src": "log",
     "est7": 10,
-    "mBest": 13,
+    "mBest": 9,
     "pcBlog": null,
     "indexed": true,
-    "comments": 4,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -43011,24 +43370,6 @@
     "grade": "mid"
    },
    {
-    "logNo": "224438746065",
-    "no": 88,
-    "title": "포켓몬카드 오사카 파는곳, 포켓몬센터 2곳과 난바 카드샵 54곳 동선",
-    "game": "포켓몬",
-    "keyword": "오사카 포켓몬카드 파는곳",
-    "ageD": 43,
-    "views": 249,
-    "perDay": 5.8,
-    "v7": 10,
-    "v7src": "log",
-    "est7": 9,
-    "mBest": 9,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 2,
-    "grade": "mid"
-   },
-   {
     "logNo": "224462024173",
     "no": 147,
     "title": "포켓몬카드 성수 파는곳, 성동구 공식 자판기 1대와 2호선 카드샵",
@@ -43072,7 +43413,7 @@
     "keyword": "포켓몬카드 스타터세트",
     "ageD": 63,
     "views": 604,
-    "perDay": 9.7,
+    "perDay": 9.6,
     "v7": 9,
     "v7src": "log",
     "est7": 8,
@@ -43216,7 +43557,7 @@
     "keyword": "성수 TCG 팝업 (이슈)",
     "ageD": 25,
     "views": 191,
-    "perDay": 7.7,
+    "perDay": 7.6,
     "v7": 8,
     "v7src": "log",
     "est7": 7,
@@ -43234,7 +43575,7 @@
     "keyword": "포켓몬카드 잠만보",
     "ageD": 11,
     "views": 27,
-    "perDay": 2.6,
+    "perDay": 2.5,
     "v7": 8,
     "v7src": "log",
     "est7": 7,
@@ -43803,6 +44144,24 @@
     "grade": "mid"
    },
    {
+    "logNo": "224494919643",
+    "no": 237,
+    "title": "포켓몬 책가방 휠라 2027, 249,000원 세트와 5만원 쿠폰",
+    "game": "포켓몬",
+    "keyword": "포켓몬 책가방 (홈판)",
+    "ageD": 1,
+    "views": 4,
+    "perDay": 4,
+    "v7": 4,
+    "v7src": "new",
+    "est7": 4,
+    "mBest": 6,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
     "logNo": "224419166297",
     "no": 1,
     "title": "포켓몬카드 30주년 팩 궁금증 7가지, 구성 봉입 중복 대회 사용까지",
@@ -43981,24 +44340,6 @@
     "indexed": null,
     "comments": 0,
     "grade": "low"
-   },
-   {
-    "logNo": "224494919643",
-    "no": 237,
-    "title": "포켓몬 책가방 휠라 2027, 249,000원 세트와 5만원 쿠폰",
-    "game": "포켓몬",
-    "keyword": "포켓몬 책가방 (홈판)",
-    "ageD": 1,
-    "views": 3,
-    "perDay": 3,
-    "v7": 3,
-    "v7src": "new",
-    "est7": 3,
-    "mBest": 6,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
    },
    {
     "logNo": "224419203598",
@@ -44206,7 +44547,7 @@
     "keyword": "포켓몬카드 이마트 쓱데이",
     "ageD": 34,
     "views": 3410,
-    "perDay": 101.1,
+    "perDay": 101,
     "v7": 2,
     "v7src": "log",
     "est7": 2,
@@ -44420,7 +44761,7 @@
     "title": "포켓몬 쿠우쿠우 콜라보 키링 5종 증정, 간장종지 8,900원 정리",
     "game": "포켓몬",
     "keyword": "쿠우쿠우 포켓몬 (이슈)",
-    "ageD": 31,
+    "ageD": 32,
     "views": 72,
     "perDay": 2.3,
     "v7": 1,
@@ -44762,7 +45103,7 @@
     "title": "포켓몬카드 오픈런 대기 181분, 기사 속 숫자 6개와 정가 기준",
     "game": "포켓몬",
     "keyword": "포켓몬카드 오픈런",
-    "ageD": 33,
+    "ageD": 34,
     "views": 112,
     "perDay": 3.3,
     "v7": 0,
@@ -44837,79 +45178,79 @@
   }
  },
  "kw": {
-  "mapAt": "2026-11-27T09:03:51.695Z",
+  "mapAt": "2026-11-30T00:34:53.401Z",
   "expand": [
    {
-    "kw": "하뚱 낱말카드 바인더",
-    "total": 170,
-    "game": "용품",
+    "kw": "리프트바운드 카페",
+    "total": 350,
+    "game": "리프트바운드",
     "intent": "정보",
-    "score": 37,
+    "score": 40.8,
     "aib": true,
-    "blogs": 0,
+    "blogs": 7,
     "near": null,
     "pick": true
    },
    {
     "kw": "포켓몬카드 시세 알아보는법",
-    "total": 95,
+    "total": 110,
     "game": "포켓몬",
     "intent": "시세",
-    "score": 36.3,
+    "score": 37.9,
+    "aib": true,
+    "blogs": 2,
+    "near": null,
+    "pick": true
+   },
+   {
+    "kw": "하뚱 낱말카드 바인더",
+    "total": 180,
+    "game": "용품",
+    "intent": "정보",
+    "score": 37.6,
     "aib": true,
     "blogs": 0,
     "near": null,
     "pick": true
    },
    {
+    "kw": "포켓몬카드 등급 보내는법",
+    "total": 110,
+    "game": "포켓몬",
+    "intent": "등급·감정",
+    "score": 34.5,
+    "aib": true,
+    "blogs": 0,
+    "near": null,
+    "pick": true
+   },
+   {
+    "kw": "리프트바운드 힛카드",
+    "total": 65,
+    "game": "리프트바운드",
+    "intent": "신상·발매",
+    "score": 34.1,
+    "aib": true,
+    "blogs": 8,
+    "near": null,
+    "pick": true
+   },
+   {
     "kw": "리프트바운드 카드 구매",
-    "total": 25,
+    "total": 15,
     "game": "리프트바운드",
     "intent": "구매형",
-    "score": 21.6,
+    "score": 18.6,
     "aib": true,
     "blogs": 10,
     "near": null,
     "pick": true
-   },
-   {
-    "kw": "포켓몬카드 30주년 편의점",
-    "total": 490,
-    "game": "포켓몬",
-    "intent": "정보",
-    "score": 37.1,
-    "aib": true,
-    "blogs": 10,
-    "near": 94,
-    "pick": true
-   },
-   {
-    "kw": "포켓몬스티커",
-    "total": 6810,
-    "game": "포켓몬",
-    "intent": "정보",
-    "score": 57.8,
-    "aib": false,
-    "blogs": 20,
-    "near": null,
-    "pick": false
-   },
-   {
-    "kw": "포켓몬카드팩",
-    "total": 2780,
-    "game": "포켓몬",
-    "intent": "정보",
-    "score": 54.7,
-    "aib": null,
-    "blogs": null,
-    "near": null,
-    "pick": false
    }
   ],
   "retarget": [
    {
     "kw": "포켓몬카드 등급",
-    "total": 9830,
+    "total": 9910,
     "no": 7,
     "logNo": "224420642062",
     "title": "포켓몬카드 등급 읽는 법, 레어도 알파벳 9개와 시크릿 번호 기준",
@@ -44922,7 +45263,7 @@
    },
    {
     "kw": "포켓몬카드 박스",
-    "total": 9200,
+    "total": 9590,
     "no": 5,
     "logNo": "224419204577",
     "title": "포켓몬카드 박스 종류 정가 총정리, MEGA 9종과 가격 인상 비교",
@@ -44935,7 +45276,7 @@
    },
    {
     "kw": "포켓몬 카드샵",
-    "total": 7490,
+    "total": 8000,
     "no": 2,
     "logNo": "224419198719",
     "title": "포켓몬 카드샵 공식 매장 15곳 위치 총정리, 발매일 대기 요령까지",
@@ -44948,7 +45289,7 @@
    },
    {
     "kw": "포켓몬카드 가격",
-    "total": 4030,
+    "total": 4080,
     "no": 82,
     "logNo": "224438737498",
     "title": "포켓몬카드 가격 유형별 정가, 팩 1,500원부터 세트 10만원까지",
@@ -44961,7 +45302,7 @@
    },
    {
     "kw": "포켓몬카드 보관함",
-    "total": 1670,
+    "total": 1730,
     "no": 108,
     "logNo": "224446265413",
     "title": "포켓몬카드 보관함 종류 4가지와 고르는 기준, 장수별 치수 정리",
@@ -44974,7 +45315,7 @@
    },
    {
     "kw": "원피스 카드 시세",
-    "total": 1570,
+    "total": 1550,
     "no": 96,
     "logNo": "224442280119",
     "title": "원피스 카드 시세 보는 법 3단계, 한글판 박스 1.1배 일본판 3배",
@@ -44987,31 +45328,31 @@
    }
   ],
   "retargetTotal": 37,
-  "expandTotal": 393
+  "expandTotal": 397
  },
  "homefeed": {
-  "at": "2026-11-30T00:34:35.144Z",
+  "at": "2026-11-30T01:27:19.640Z",
   "baseline": 84,
   "days": [
    {
     "date": "2026-11-30",
-    "home": 18,
-    "share": 15.3,
+    "home": 22,
+    "share": 16.2,
     "top": [
      {
       "logNo": "224483062634",
       "title": "포켓몬카드 스타트덱100 배틀컬렉션 구성, 9,000원 덱 100종",
-      "cv": 8
+      "cv": 9
      },
      {
       "logNo": "224483079810",
       "title": "포켓몬카드 30주년 정가 제품 5종, 팩 3,500원부터 박스까지",
-      "cv": 6
+      "cv": 9
      },
      {
-      "logNo": "224465661513",
-      "title": "포켓몬카드 아트박스 판매 확인, 공식 자판기 0곳과 온라인몰 3건",
-      "cv": 5
+      "logNo": "224469995613",
+      "title": "포켓몬카드 메가리자몽X ex 카드 종류 5가지, 번호와 수록 팩 정리",
+      "cv": 6
      }
     ],
     "spike": false
@@ -45066,16 +45407,6 @@
    "type": "routine",
    "title": "루틴 결과 확인 필요: 카페 정보 글",
    "text": "2026-11-26 10:00 · 보고 없음"
-  },
-  {
-   "level": "info",
-   "type": "slots",
-   "title": "예약 빈 슬롯 (2일)",
-   "text": "12/2 0/3 · 12/3 0/3 · 월·목 09:30 신규 글 루틴이 채움",
-   "action": {
-    "label": "새 글 1개 요청",
-    "preset": 5
-   }
   }
  ],
  "taskSlots": [
