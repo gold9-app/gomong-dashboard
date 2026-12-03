@@ -1,11 +1,11 @@
 {
- "collectedAt": "2026-12-02T23:01:26.228Z",
- "collectedAtText": "2026-12-03 08:01",
- "elapsedMs": 629,
+ "collectedAt": "2026-12-03T01:09:57.837Z",
+ "collectedAtText": "2026-12-03 10:09",
+ "elapsedMs": 574,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
- "articles": 74,
+ "articles": 76,
  "grade": null,
  "pendingLevelUps": null,
  "todayAttendance": 0,
@@ -16,7 +16,7 @@
   "grade": "매니저",
   "mode": "매니저",
   "managerExpected": "2026-10-07",
-  "checkedAt": "2026-12-02 20:30",
+  "checkedAt": "2026-12-03 10:01",
   "becameManagerAt": "2026-10-06 10:01",
   "note": "rmarn99 계정. 2026-09-22 카페 가입. 매니저 위임 신청 중(옛 계정 닉 고몽이). 루틴 cafeAccountCheck(pg)가 매 회차 갱신."
  },
@@ -24,11 +24,47 @@
  "infoPlan": {
   "start": "2026-09-22",
   "target": 8,
-  "done": 38,
-  "thisWeek": 2,
+  "done": 40,
+  "thisWeek": 4,
   "reads": 204,
   "comments": 0,
   "posts": [
+   {
+    "articleId": 80,
+    "menuId": 15,
+    "menuName": "리프트바운드 덱·대회",
+    "title": "리프트바운드 코리아 메이저 12월 5~6일 일정과 상금 표",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-03 10:06",
+    "ts": 1796259990870,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/80"
+   },
+   {
+    "articleId": 79,
+    "menuId": 18,
+    "menuName": "TCG 주간 시세",
+    "title": "포켓몬카드 30주년 시세 12월 1주차, 뮤 RGB 65만엔",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-03 10:06",
+    "ts": 1796259964753,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/79"
+   },
    {
     "articleId": 78,
     "menuId": 14,
@@ -208,46 +244,46 @@
     "isNotice": false,
     "hasImage": false,
     "url": "https://cafe.naver.com/gurapaduck/69"
-   },
-   {
-    "articleId": 68,
-    "menuId": 14,
-    "menuName": "리프트바운드 정보·시세",
-    "title": "리프트바운드 룬 사용 규칙 표, 턴마다 2장 전개 에너지 1",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-05 10:06",
-    "ts": 1793840806120,
-    "commentCount": 0,
-    "readCount": 0,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/68"
-   },
-   {
-    "articleId": 67,
-    "menuId": 18,
-    "menuName": "TCG 주간 시세",
-    "title": "포켓몬카드 30주년 시세 11월 1주차, 일판 박스 20900엔",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-05 10:06",
-    "ts": 1793840773700,
-    "commentCount": 0,
-    "readCount": 8,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/67"
    }
   ]
  },
  "infoPosts": [
+  {
+   "articleId": 80,
+   "menuId": 15,
+   "menuName": "리프트바운드 덱·대회",
+   "title": "리프트바운드 코리아 메이저 12월 5~6일 일정과 상금 표",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-03 10:06",
+   "ts": 1796259990870,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/80"
+  },
+  {
+   "articleId": 79,
+   "menuId": 18,
+   "menuName": "TCG 주간 시세",
+   "title": "포켓몬카드 30주년 시세 12월 1주차, 뮤 RGB 65만엔",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-03 10:06",
+   "ts": 1796259964753,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/79"
+  },
   {
    "articleId": 78,
    "menuId": 14,
@@ -571,42 +607,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/61"
-  },
-  {
-   "articleId": 60,
-   "menuId": 14,
-   "menuName": "리프트바운드 정보·시세",
-   "title": "리프트바운드 키워드 28개 뜻 표, 맹공 보호막 탱커 후방",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-22 21:49",
-   "ts": 1792673365217,
-   "commentCount": 0,
-   "readCount": 1,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/60"
-  },
-  {
-   "articleId": 59,
-   "menuId": 18,
-   "menuName": "TCG 주간 시세",
-   "title": "포켓몬카드 30주년 시세 10월 4주차, 루기아 17500엔",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-22 21:48",
-   "ts": 1792673334480,
-   "commentCount": 0,
-   "readCount": 6,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/59"
   }
  ],
  "links": {
@@ -631,7 +631,7 @@
   {
    "menuId": 8,
    "name": "공지사항",
-   "count": 3,
+   "count": 1,
    "latest": "2026-09-19 23:49"
   },
   {
@@ -673,8 +673,8 @@
   {
    "menuId": 15,
    "name": "리프트바운드 덱·대회",
-   "count": 2,
-   "latest": "2026-11-10 10:06"
+   "count": 3,
+   "latest": "2026-12-03 10:06"
   },
   {
    "menuId": 16,
@@ -691,8 +691,8 @@
   {
    "menuId": 18,
    "name": "TCG 주간 시세",
-   "count": 7,
-   "latest": "2026-11-19 10:04"
+   "count": 8,
+   "latest": "2026-12-03 10:06"
   },
   {
    "menuId": 19,
@@ -774,6 +774,42 @@
   }
  ],
  "recentArticles": [
+  {
+   "articleId": 80,
+   "menuId": 15,
+   "menuName": "리프트바운드 덱·대회",
+   "title": "리프트바운드 코리아 메이저 12월 5~6일 일정과 상금 표",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-03 10:06",
+   "ts": 1796259990870,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/80"
+  },
+  {
+   "articleId": 79,
+   "menuId": 18,
+   "menuName": "TCG 주간 시세",
+   "title": "포켓몬카드 30주년 시세 12월 1주차, 뮤 RGB 65만엔",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-03 10:06",
+   "ts": 1796259964753,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/79"
+  },
   {
    "articleId": 78,
    "menuId": 14,
@@ -1277,42 +1313,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/51"
-  },
-  {
-   "articleId": 50,
-   "menuId": 15,
-   "menuName": "리프트바운드 덱·대회",
-   "title": "리프트바운드 대회 4종류 표, 넥서스 나이트부터 코리아 메이저",
-   "prefix": null,
-   "writer": "고몽이의 고씨",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-06 10:07",
-   "ts": 1791248839787,
-   "commentCount": 0,
-   "readCount": 6,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/50"
-  },
-  {
-   "articleId": 49,
-   "menuId": 17,
-   "menuName": "카드용품·보관",
-   "title": "포켓몬카드 등급 슬랩 보관법 3단계, 자외선 습도 케이스 기준",
-   "prefix": null,
-   "writer": "고몽이의 고씨",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-06 10:06",
-   "ts": 1791248807267,
-   "commentCount": 0,
-   "readCount": 12,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/49"
   }
  ],
  "unansweredQuestions": [],
@@ -1321,11 +1321,11 @@
  "newGreetings": [],
  "alerts": [],
  "counts": {
-  "notices": 3,
+  "notices": 1,
   "questions": 0,
   "trades": 0,
   "byMember": 2,
-  "infoPosts": 43
+  "infoPosts": 45
  },
  "errors": []
 }
