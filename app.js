@@ -336,14 +336,14 @@ function queue() {
   const days = Object.keys(byDay).sort();
   const games = D.games?.count || {}, target = D.games?.target || {};
   const total = Object.values(games).reduce((a, b) => a + b, 0) || 1;
-  const colors = { '포켓몬': 'var(--red)', '리프트바운드': 'var(--violet)', '원피스': 'var(--info)', '용품': 'var(--teal)', '용품·공통': 'var(--teal)', '미분류': 'var(--faint)' };
+  const colors = { '게임': 'var(--warn, #e0a030)', '서브컬쳐': '#d65db1', '공통': 'var(--teal)', '포켓몬': 'var(--red)', '리프트바운드': 'var(--violet)', '원피스': 'var(--info)', '용품': 'var(--teal)', '용품·공통': 'var(--teal)', '미분류': 'var(--faint)' };
   const pk = games['포켓몬'] || 0, etcPct = Math.round((total - pk) / total * 100);
   return `${staleBanner()}
   <div class="h-sec"><h2>게임 비중</h2><span class="meta">전체 ${total}개</span></div>
   <section class="card">
     <div class="stack">${Object.entries(games).map(([g, c]) => `<span style="width:${c / total * 100}%;background:${colors[g] || colors['미분류']}"></span>`).join('')}</div>
     <div class="legend">${Object.entries(games).map(([g, c]) => `<div><i style="background:${colors[g] || colors['미분류']}"></i><span class="lg-n">${esc(g)}</span> <b>${c}</b>개 · ${Math.round(c / total * 100)}%</div>`).join('')}</div>
-    <div class="legend-target">목표 포켓몬 ${target['포켓몬'] ?? 80}% · 기타 ${target['기타'] ?? 20}% → 현재 포켓몬 <b>${Math.round(pk / total * 100)}%</b> · 기타 <b>${etcPct}%</b></div>
+    <div class="legend-target">목표 포켓몬 ${target['포켓몬'] ?? 55}% · 게임·서브컬쳐 ${target['게임·서브컬쳐'] ?? 35}% · 기타 ${target['기타'] ?? 10}% → 현재 포켓몬 <b>${Math.round(pk / total * 100)}%</b> · 게임·서브컬쳐 <b>${Math.round(((games['게임'] || 0) + (games['서브컬쳐'] || 0)) / total * 100)}%</b> · 기타 <b>${Math.max(0, etcPct - Math.round(((games['게임'] || 0) + (games['서브컬쳐'] || 0)) / total * 100))}%</b> (12/9부터 새 글 기준)</div>
   </section>
   <div class="h-sec"><h2>예약 큐</h2><span class="meta">${D.queue.length}건</span></div>
   ${days.length ? `<div class="tl">${days.map(d => `<div class="day ${d === t ? 'today' : ''}"><div class="dh"><b>${md(d)} (${dow(d)})${d === t ? ' 오늘' : ''}</b><span>${byDay[d].length}건${byDay[d].length > 3 ? ' · 초과' : ''}</span></div><section class="card"><div class="list">${byDay[d].map(q => { const p = findPost(q.logNo) || {}; return item({ href: postUrl(q.logNo), time: q.postDateText.slice(11, 16), no: p.no, game: p.game, badges: p.category ? `<span class="badge">${esc(p.category.replace(/^(포켓몬 카드|리프트바운드|원피스 카드) /, ''))}</span>` : '', title: q.title }); }).join('')}</div></section></div>`).join('')}</div>` : `<section class="card">${empty('예약된 글이 없습니다. 월·목 09:30 신규 글 루틴이 채웁니다.')}</section>`}`;
