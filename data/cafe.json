@@ -1,7 +1,7 @@
 {
- "collectedAt": "2026-12-09T11:30:42.501Z",
- "collectedAtText": "2026-12-09 20:30",
- "elapsedMs": 516,
+ "collectedAt": "2026-12-10T03:26:55.113Z",
+ "collectedAtText": "2026-12-10 12:26",
+ "elapsedMs": 609,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
@@ -25,7 +25,7 @@
   "start": "2026-09-22",
   "target": 8,
   "done": 40,
-  "thisWeek": 2,
+  "thisWeek": 0,
   "reads": 221,
   "comments": 0,
   "posts": [
