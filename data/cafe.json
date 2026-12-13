@@ -1,7 +1,7 @@
 {
- "collectedAt": "2026-12-13T11:30:24.019Z",
- "collectedAtText": "2026-12-13 20:30",
- "elapsedMs": 647,
+ "collectedAt": "2026-12-13T23:01:54.594Z",
+ "collectedAtText": "2026-12-14 08:01",
+ "elapsedMs": 721,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
@@ -9,7 +9,7 @@
  "grade": null,
  "pendingLevelUps": null,
  "todayAttendance": 0,
- "todayMission": null,
+ "todayMission": "요즘 가장 기대되는 포켓몬카드 신제품 이름을 적어주세요!",
  "useMemberLevel": true,
  "account": {
   "nick": "고몽이TCG",
@@ -26,7 +26,7 @@
   "target": 8,
   "done": 40,
   "thisWeek": 0,
-  "reads": 223,
+  "reads": 225,
   "comments": 0,
   "posts": [
    {
