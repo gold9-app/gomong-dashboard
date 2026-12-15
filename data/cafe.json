@@ -1,11 +1,11 @@
 {
- "collectedAt": "2026-12-14T23:01:46.425Z",
- "collectedAtText": "2026-12-15 08:01",
- "elapsedMs": 598,
+ "collectedAt": "2026-12-15T01:04:29.432Z",
+ "collectedAtText": "2026-12-15 10:04",
+ "elapsedMs": 611,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
- "articles": 76,
+ "articles": 78,
  "grade": null,
  "pendingLevelUps": null,
  "todayAttendance": 0,
@@ -16,7 +16,7 @@
   "grade": "매니저",
   "mode": "매니저",
   "managerExpected": "2026-10-07",
-  "checkedAt": "2026-12-14 20:30",
+  "checkedAt": "2026-12-15 10:01",
   "becameManagerAt": "2026-10-06 10:01",
   "note": "rmarn99 계정. 2026-09-22 카페 가입. 매니저 위임 신청 중(옛 계정 닉 고몽이). 루틴 cafeAccountCheck(pg)가 매 회차 갱신."
  },
@@ -24,11 +24,47 @@
  "infoPlan": {
   "start": "2026-09-22",
   "target": 8,
-  "done": 40,
-  "thisWeek": 0,
+  "done": 42,
+  "thisWeek": 2,
   "reads": 226,
   "comments": 0,
   "posts": [
+   {
+    "articleId": 82,
+    "menuId": 10,
+    "menuName": "포켓몬카드 정보·입문",
+    "title": "포켓몬카드 덱 뽑기 선택 섞기 용어 7가지 표, 까지와 모두 뜻",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-15 10:03",
+    "ts": 1797296637303,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/82"
+   },
+   {
+    "articleId": 81,
+    "menuId": 12,
+    "menuName": "포켓몬카드 덱·룰·대회",
+    "title": "포켓몬카드 데미지 문구 9가지 처리 표, 추가한다와 플러스 차이",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-15 10:03",
+    "ts": 1797296593900,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/81"
+   },
    {
     "articleId": 80,
     "menuId": 15,
@@ -208,46 +244,46 @@
     "isNotice": false,
     "hasImage": false,
     "url": "https://cafe.naver.com/gurapaduck/71"
-   },
-   {
-    "articleId": 70,
-    "menuId": 15,
-    "menuName": "리프트바운드 덱·대회",
-    "title": "리프트바운드 레디언스 쇼다운 덱 구성 표, 세라핀 이블린 56장",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-10 10:06",
-    "ts": 1794272766173,
-    "commentCount": 0,
-    "readCount": 3,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/70"
-   },
-   {
-    "articleId": 69,
-    "menuId": 10,
-    "menuName": "포켓몬카드 정보·입문",
-    "title": "포켓몬카드 특성과 기술 차이 7가지 표, 특성은 차례가 안 끝남",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-10 10:05",
-    "ts": 1794272737007,
-    "commentCount": 0,
-    "readCount": 3,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/69"
    }
   ]
  },
  "infoPosts": [
+  {
+   "articleId": 82,
+   "menuId": 10,
+   "menuName": "포켓몬카드 정보·입문",
+   "title": "포켓몬카드 덱 뽑기 선택 섞기 용어 7가지 표, 까지와 모두 뜻",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-15 10:03",
+   "ts": 1797296637303,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/82"
+  },
+  {
+   "articleId": 81,
+   "menuId": 12,
+   "menuName": "포켓몬카드 덱·룰·대회",
+   "title": "포켓몬카드 데미지 문구 9가지 처리 표, 추가한다와 플러스 차이",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-15 10:03",
+   "ts": 1797296593900,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/81"
+  },
   {
    "articleId": 80,
    "menuId": 15,
@@ -571,42 +607,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/63"
-  },
-  {
-   "articleId": 62,
-   "menuId": 12,
-   "menuName": "포켓몬카드 덱·룰·대회",
-   "title": "포켓몬카드 덱 셔플과 컷 규정 표, 매쉬 셔플 권장 2개 나누기",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-27 10:05",
-   "ts": 1793063138167,
-   "commentCount": 0,
-   "readCount": 1,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/62"
-  },
-  {
-   "articleId": 61,
-   "menuId": 16,
-   "menuName": "원피스카드 정보·시세",
-   "title": "원피스카드 덱 구성 규칙 표, 리더 색 제한과 같은 넘버 4장",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-27 10:05",
-   "ts": 1793063108777,
-   "commentCount": 0,
-   "readCount": 0,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/61"
   }
  ],
  "links": {
@@ -619,8 +619,8 @@
   {
    "menuId": 1,
    "name": "자유게시판",
-   "count": 1,
-   "latest": "2026-09-19 19:45"
+   "count": 0,
+   "latest": null
   },
   {
    "menuId": 7,
@@ -643,8 +643,8 @@
   {
    "menuId": 10,
    "name": "포켓몬카드 정보·입문",
-   "count": 10,
-   "latest": "2026-11-17 10:04"
+   "count": 11,
+   "latest": "2026-12-15 10:03"
   },
   {
    "menuId": 11,
@@ -656,7 +656,7 @@
    "menuId": 12,
    "name": "포켓몬카드 덱·룰·대회",
    "count": 9,
-   "latest": "2026-12-01 10:06"
+   "latest": "2026-12-15 10:03"
   },
   {
    "menuId": 13,
@@ -774,6 +774,42 @@
   }
  ],
  "recentArticles": [
+  {
+   "articleId": 82,
+   "menuId": 10,
+   "menuName": "포켓몬카드 정보·입문",
+   "title": "포켓몬카드 덱 뽑기 선택 섞기 용어 7가지 표, 까지와 모두 뜻",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-15 10:03",
+   "ts": 1797296637303,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/82"
+  },
+  {
+   "articleId": 81,
+   "menuId": 12,
+   "menuName": "포켓몬카드 덱·룰·대회",
+   "title": "포켓몬카드 데미지 문구 9가지 처리 표, 추가한다와 플러스 차이",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-15 10:03",
+   "ts": 1797296593900,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/81"
+  },
   {
    "articleId": 80,
    "menuId": 15,
@@ -1277,42 +1313,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/53"
-  },
-  {
-   "articleId": 52,
-   "menuId": 12,
-   "menuName": "포켓몬카드 덱·룰·대회",
-   "title": "포켓몬카드 코리안리그 준비물 7가지 표, 덱 레시피 제출 시간",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-08 10:08",
-   "ts": 1791421719593,
-   "commentCount": 0,
-   "readCount": 5,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/52"
-  },
-  {
-   "articleId": 51,
-   "menuId": 18,
-   "menuName": "TCG 주간 시세",
-   "title": "포켓몬카드 30주년 시세 10월 2주차, 일판 박스 26000엔",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-08 10:08",
-   "ts": 1791421686157,
-   "commentCount": 0,
-   "readCount": 27,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/51"
   }
  ],
  "unansweredQuestions": [],
@@ -1325,7 +1325,7 @@
   "questions": 0,
   "trades": 0,
   "byMember": 2,
-  "infoPosts": 45
+  "infoPosts": 46
  },
  "errors": []
 }
