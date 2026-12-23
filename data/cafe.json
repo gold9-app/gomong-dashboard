@@ -1,7 +1,7 @@
 {
- "collectedAt": "2026-12-15T04:01:53.613Z",
- "collectedAtText": "2026-12-15 13:01",
- "elapsedMs": 753,
+ "collectedAt": "2026-12-23T12:24:27.405Z",
+ "collectedAtText": "2026-12-23 21:24",
+ "elapsedMs": 652,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
@@ -9,24 +9,25 @@
  "grade": null,
  "pendingLevelUps": null,
  "todayAttendance": 0,
- "todayMission": "카드 보관할 때 꼭 쓰는 용품 하나만 적어주세요!",
+ "todayMission": null,
  "useMemberLevel": true,
  "account": {
   "nick": "고몽이TCG",
   "grade": "매니저",
   "mode": "매니저",
   "managerExpected": "2026-10-07",
-  "checkedAt": "2026-12-15 10:01",
+  "checkedAt": "2026-12-17 이전 확인값 복원",
   "becameManagerAt": "2026-10-06 10:01",
-  "note": "rmarn99 계정. 2026-09-22 카페 가입. 매니저 위임 신청 중(옛 계정 닉 고몽이). 루틴 cafeAccountCheck(pg)가 매 회차 갱신."
+  "note": "rmarn99 계정. 2026-09-22 카페 가입. 매니저 위임 신청 중(옛 계정 닉 고몽이). 루틴 cafeAccountCheck(pg)가 매 회차 갱신.",
+  "lastCheckFailed": "2026-12-22 20:30 네이버 로그인 풀림(로그아웃 상태 값 되돌림)"
  },
  "isManager": true,
  "infoPlan": {
   "start": "2026-09-22",
   "target": 8,
   "done": 42,
-  "thisWeek": 2,
-  "reads": 226,
+  "thisWeek": 0,
+  "reads": 233,
   "comments": 0,
   "posts": [
    {
