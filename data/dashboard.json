@@ -1,20 +1,20 @@
 {
- "collectedAt": "2026-12-23T12:23:51.374Z",
- "collectedAtText": "2026-12-23 21:23",
+ "collectedAt": "2026-12-23T12:28:35.910Z",
+ "collectedAtText": "2026-12-23 21:28",
  "blogId": "rmarn99",
  "blogUrl": "https://blog.naver.com/rmarn99",
  "blogName": "고몽이의 TCG 센터",
  "reopenedAt": "2026-09-21",
  "previousBlogId": "gold_ggu",
- "elapsedMs": 35871,
+ "elapsedMs": 20834,
  "errors": [],
  "summary": {
   "publicCount": 307,
   "queueCount": 0,
   "totalCount": 307,
-  "todayCv": 850,
+  "todayCv": 855,
   "yesterdayCv": 981,
-  "todayVisitor": 793,
+  "todayVisitor": 796,
   "buddyCount": 479,
   "citations": {
    "cumulative": 749664,
@@ -23,20 +23,20 @@
    "currentMonth": 12,
    "selectionPeriodMonth": 10
   },
-  "unansweredComments": 43,
+  "unansweredComments": 17,
   "totalComments": 170,
   "v5Pending": 0,
   "probeFail": 0,
   "searchOff": 0,
-  "totalReadCount": 86368,
+  "totalReadCount": 86372,
   "notIndexed48": 22,
-  "indexRatio48": 92.7
+  "indexRatio48": 92.8
  },
  "alerts": [
   {
    "level": "warn",
    "type": "comment",
-   "text": "미답변 댓글 43건"
+   "text": "미답변 댓글 17건"
   }
  ],
  "posts": [
@@ -5629,7 +5629,7 @@
    "url": "https://blog.naver.com/rmarn99/224461951127",
    "openType": "2",
    "searchYn": true,
-   "readCount": 791,
+   "readCount": 793,
    "commentCount": 4,
    "unanswered": 0,
    "v5": true,
@@ -8086,7 +8086,7 @@
    "url": "https://blog.naver.com/rmarn99/224478768232",
    "openType": "2",
    "searchYn": true,
-   "readCount": 264,
+   "readCount": 265,
    "commentCount": 4,
    "unanswered": 0,
    "v5": true,
@@ -8399,8 +8399,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 345,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 6,
@@ -8555,8 +8555,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 1062,
-   "commentCount": 3,
-   "unanswered": 1,
+   "commentCount": 4,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 8,
@@ -8594,8 +8594,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 584,
-   "commentCount": 4,
-   "unanswered": 2,
+   "commentCount": 6,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 9,
@@ -8633,8 +8633,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 106,
-   "commentCount": 4,
-   "unanswered": 4,
+   "commentCount": 7,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 21,
    "imgs": 10,
@@ -8789,8 +8789,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 136,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 12,
@@ -8867,8 +8867,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 305,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 10,
@@ -8944,9 +8944,9 @@
    "url": "https://blog.naver.com/rmarn99/224494921825",
    "openType": "2",
    "searchYn": true,
-   "readCount": 53,
-   "commentCount": 2,
-   "unanswered": 2,
+   "readCount": 54,
+   "commentCount": 4,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 8,
@@ -9101,8 +9101,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 193,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 6,
@@ -9257,8 +9257,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 60,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 10,
@@ -9374,8 +9374,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 350,
-   "commentCount": 2,
-   "unanswered": 2,
+   "commentCount": 4,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 21,
    "imgs": 8,
@@ -9803,8 +9803,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 362,
-   "commentCount": 2,
-   "unanswered": 2,
+   "commentCount": 4,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 11,
@@ -9842,8 +9842,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 31,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 10,
@@ -9920,8 +9920,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 732,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 8,
@@ -10115,8 +10115,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 17,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 27,
    "imgs": 9,
@@ -10154,8 +10154,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 112,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 21,
    "imgs": 10,
@@ -10193,8 +10193,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 103,
-   "commentCount": 2,
-   "unanswered": 2,
+   "commentCount": 3,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 17,
    "imgs": 11,
@@ -10349,8 +10349,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 118,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 23,
    "imgs": 12,
@@ -10622,8 +10622,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 149,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 9,
@@ -11009,8 +11009,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 15,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 21,
    "imgs": 9,
@@ -11019,7 +11019,7 @@
    "rank": null,
    "aiCited": false,
    "mRank": null,
-   "indexed": null
+   "indexed": true
   },
   {
    "no": 293,
@@ -11044,7 +11044,7 @@
    "rank": null,
    "aiCited": false,
    "mRank": null,
-   "indexed": null
+   "indexed": true
   },
   {
    "no": 294,
@@ -11069,7 +11069,7 @@
    "rank": null,
    "aiCited": false,
    "mRank": null,
-   "indexed": null
+   "indexed": true
   },
   {
    "no": 295,
@@ -11094,7 +11094,7 @@
    "rank": null,
    "aiCited": false,
    "mRank": null,
-   "indexed": null
+   "indexed": true
   },
   {
    "no": 296,
@@ -11209,8 +11209,8 @@
    "openType": "2",
    "searchYn": true,
    "readCount": 51,
-   "commentCount": 1,
-   "unanswered": 1,
+   "commentCount": 2,
+   "unanswered": 0,
    "v5": true,
    "internalLinks": 17,
    "imgs": 11,
@@ -11681,6 +11681,370 @@
  "queue": [],
  "comments": [
   {
+   "logNo": "224484504000",
+   "commentNo": "914123745176584469",
+   "parentCommentNo": "911884104499200051",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "스탠드까지 있으니 지방별로 줄 세워두면 볼만하겠죠. 하나씩 모으는 재미 붙으실 듯요",
+   "regTime": "2026-12-23T21:27:59+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224484504000",
+   "commentNo": "914123738314703117",
+   "parentCommentNo": "912442112891420805",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "풀세트 노리시는군요 ㅎㅎ 원하시는 세트 다 모으셨으면 좋겠습니다",
+   "regTime": "2026-12-23T21:27:53+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224483071151",
+   "commentNo": "914123731771588845",
+   "parentCommentNo": "912372357891358876",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "아 그런 평도 있군요.. 직접 가보신 분들 얘기가 제일 정확하죠. 가실 분들은 참고하시면 좋겠네요",
+   "regTime": "2026-12-23T21:27:48+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224483079810",
+   "commentNo": "914123725043925189",
+   "parentCommentNo": "911757719935910004",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "이상해씨 30주년 카드였으면 경쟁 엄청났을 듯요 ㅋㅋ 이상해씨 팬심 인정합니다",
+   "regTime": "2026-12-23T21:27:42+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494809289",
+   "commentNo": "914123718769246367",
+   "parentCommentNo": "911700890556039248",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "박스 반반 디자인은 보자마자 눈에 들어오더라구요. 진열해두기 좋은 디자인이죠",
+   "regTime": "2026-12-23T21:27:35+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494809289",
+   "commentNo": "914123712091914380",
+   "parentCommentNo": "911706710538715327",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "조합부터 인기 많을 만했죠 ㅎㅎ 당첨 소식 들으셨으면 좋겠네요",
+   "regTime": "2026-12-23T21:27:29+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494809289",
+   "commentNo": "914123704928043125",
+   "parentCommentNo": "911713797721292969",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "그쵸 순서 신경 안 써도 되니 마감만 챙기면 되죠. 늦었지만 좋은 결과 있으셨길 바랍니다",
+   "regTime": "2026-12-23T21:27:23+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494915374",
+   "commentNo": "914123693485981766",
+   "parentCommentNo": "911853799948157167",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "잠만보 무늬 고르신 거 보니 보는 눈 있으시네요 ㅎㅎ 담요 재입고 소식 보이면 따로 올려볼게요",
+   "regTime": "2026-12-23T21:27:12+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494918051",
+   "commentNo": "914123687177748512",
+   "parentCommentNo": "911904555472519316",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "엠라이트 일러스트 예쁘죠. 이번 팩에서 제일 눈길 가는 카드 중 하나인 듯요",
+   "regTime": "2026-12-23T21:27:05+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494921825",
+   "commentNo": "914123680399753488",
+   "parentCommentNo": "911964604282700047",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "고라파덕은 멍한 표정이 반칙이죠 ㅋㅋ 방향제로 만들어 놓으니 더 귀엽더라구요",
+   "regTime": "2026-12-23T21:26:59+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494921825",
+   "commentNo": "914123674108297474",
+   "parentCommentNo": "911997611727126546",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "차에 하나 걸어두면 볼 때마다 기분 좋을 듯요 ㅎㅎ",
+   "regTime": "2026-12-23T21:26:54+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224494927439",
+   "commentNo": "914123667061866728",
+   "parentCommentNo": "912078147598417960",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "메가개굴닌자는 다들 찾는 카드라 더 힘들죠 ㅠ 원하던 카드 대신 다른 게 나오면 허탈한 거 인정입니다. 언젠가 꼭 손에 넣으시길",
+   "regTime": "2026-12-23T21:26:48+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224497865929",
+   "commentNo": "914123660535529657",
+   "parentCommentNo": "912172795541061732",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "박스 열심히 사셨는데 안 나오면 속 쓰리죠.. 다음엔 꼭 뽑으셨으면 좋겠습니다",
+   "regTime": "2026-12-23T21:26:42+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502382976",
+   "commentNo": "914123634497290321",
+   "parentCommentNo": "912239880145207472",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "맞아요 종료일이 안 보여서 따로 적어뒀죠. 공지 업데이트 뜨면 바로 반영해 보겠습니다",
+   "regTime": "2026-12-23T21:26:17+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224497873784",
+   "commentNo": "914123627434082353",
+   "parentCommentNo": "912274345412264081",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "제일 좋아하시는 시리즈였다니 쓴 보람 있네요 ㅎㅎ 꾸준히 봐주셔서 늘 힘이 됩니다",
+   "regTime": "2026-12-23T21:26:11+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224497873784",
+   "commentNo": "914123622619021344",
+   "parentCommentNo": "912287959569399877",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "인정합니다. 진화형도 멋지지만 결국 이브이 그대로일 때가 제일 귀엽죠",
+   "regTime": "2026-12-23T21:26:05+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502300164",
+   "commentNo": "914123615824249115",
+   "parentCommentNo": "912541364065927230",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "작가가 전부 다르다 보니 이브이 계열만 따로 모아도 화풍 비교하는 맛이 있죠. 그걸 알아봐 주셔서 반갑네요",
+   "regTime": "2026-12-23T21:25:59+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502300164",
+   "commentNo": "914123609214025963",
+   "parentCommentNo": "912542005492449326",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "늘 진심이라고 해주시니 쑥스럽네요 ㅎㅎ 이번 SAR은 일러스트가 다 달라서 모으는 맛이 있더라구요",
+   "regTime": "2026-12-23T21:25:54+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502302125",
+   "commentNo": "914123603778207972",
+   "parentCommentNo": "912587844067786906",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "피카츄 종지 챙기셨으면 이미 반은 성공하신 거죠 ㅎㅎ 스탬프는 이달 말까지라 한 번 더 가실 일 있으면 노려보셔도 좋겠네요",
+   "regTime": "2026-12-23T21:25:48+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502311947",
+   "commentNo": "914123595037278423",
+   "parentCommentNo": "912639734503702576",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "꼼꼼하게 봐주셨다니 힘 나네요 ㅎㅎ 언제든 편하게 보고 가시죠",
+   "regTime": "2026-12-23T21:25:41+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502327168",
+   "commentNo": "914123590289326221",
+   "parentCommentNo": "912798927667855402",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "도시락통까지 이렇게 나오면 탐날 만하죠 ㅋㅋ 귀엽게 봐주셔서 반갑습니다",
+   "regTime": "2026-12-23T21:25:35+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224502329283",
+   "commentNo": "914123582689247372",
+   "parentCommentNo": "912838725807898721",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "당첨되신 분들 많았다니 다행이네요 ㅎㅎ 카드 쪽도 한번 발 들이시면 재밌으실 듯합니다",
+   "regTime": "2026-12-23T21:25:28+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224509266288",
+   "commentNo": "914123574904619119",
+   "parentCommentNo": "912880876449169453",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "한번 수집욕 터지면 지갑이 남아나질 않죠 ㅎㅎ 덱 세트는 바로 게임 되는 구성이라 그나마 납득되는 편이에요",
+   "regTime": "2026-12-23T21:25:22+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224512030324",
+   "commentNo": "914123570039226457",
+   "parentCommentNo": "913105232001499299",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "연말에 딱 필요하셨다니 타이밍 좋았네요. 할인 조건이 제각각이라 결제 전에 한 번 더 보시면 좋겠습니다",
+   "regTime": "2026-12-23T21:25:16+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224509271080",
+   "commentNo": "914123563445780518",
+   "parentCommentNo": "913088918876848201",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "그쵸 요즘 세대는 이름부터 낯선 친구들이 많죠 ㅋㅋ 오랜만이라는 느낌 인정합니다. 메가진화는 옛날 포켓몬이 많아서 반가운 맛이 있어요",
+   "regTime": "2026-12-23T21:25:10+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
+   "logNo": "224511063560",
+   "commentNo": "914123557137547276",
+   "parentCommentNo": "913347665289281773",
+   "replyLevel": 2,
+   "userName": "고몽이",
+   "contents": "그쵸 한 장 사면 배송비가 더 나오는 구조라 좀 웃기죠 ㅎㅎ 아이들 칭찬판 고르실 때 쓸모 있었다니 다행입니다",
+   "regTime": "2026-12-23T21:25:04+0900",
+   "mine": true,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": false
+  },
+  {
    "logNo": "224515255350",
    "commentNo": "914044982539583553",
    "parentCommentNo": "914044982539583553",
@@ -11815,10 +12179,10 @@
    "contents": "2,700원짜리 시트 한 장은 배송비가 상품값보다 더 크네요ㅎㅎ 칭찬판 6장에 스티커 4장 들어 있는 구성도 표로 바로 비교돼서 아이들용으로 고르기 편하겠어요. 잘 봤습니다!",
    "regTime": "2026-12-15T12:41:40+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224511059060",
@@ -11843,10 +12207,10 @@
    "contents": "카드가 아닌 케이크 정보까지 정리해주시다니<br>너무 유용한 거 같습니다!<br>연말이라 케이크가 필요하던 참이었는데<br>좋은 정리 글 감사합니다!!",
    "regTime": "2026-12-12T21:58:35+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224509271080",
@@ -11857,10 +12221,10 @@
    "contents": "세대에 따라 메가 진화 구성보면 참 오랜만이다 싶네요 요새 세대는 거의 모르는 친구들이라 ㅋㅋㅋㅋ",
    "regTime": "2026-12-12T17:45:23+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224509270012",
@@ -11927,10 +12291,10 @@
    "contents": "포켓몬카드도 장난아니게 비싸네요... ㅎㅎㅎㅎ 수집욕구 터지면 큰일날꺼같은 ㅠㅠ",
    "regTime": "2026-12-10T11:56:08+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502329283",
@@ -11941,10 +12305,10 @@
    "contents": "오늘  SNS보니까 거의 대부분 당첨이 되었더라구요! 포켓몬 카드도 재밌던데 하나씩 알아봐야겠어요 ㅎㅎ",
    "regTime": "2026-12-10T01:01:53+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502327168",
@@ -11955,10 +12319,10 @@
    "contents": "너무 귀여운 거 같은데요 ㅋㅋㅋㅋ<br>탐납니다...",
    "regTime": "2026-12-09T14:44:07+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502311947",
@@ -11969,10 +12333,10 @@
    "contents": "꼼꼼한 글 잘 보고 갑니다. 자주 들를게요.",
    "regTime": "2026-12-07T21:33:08+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502302125",
@@ -11983,10 +12347,10 @@
    "contents": "아 스템프 이벤트도 있군요 ??ㅎ 피카츄 종지만 겟하고 귀가한....",
    "regTime": "2026-12-07T08:07:41+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502300164",
@@ -11997,10 +12361,10 @@
    "contents": "포켓몬 카드에 늘 진심인 고몽이님 ! 오늘도 멋진 포스팅 잘 보고 갑니다~!! 멋진카드들이에요",
    "regTime": "2026-12-06T20:16:11+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502300164",
@@ -12011,10 +12375,10 @@
    "contents": "SAR 33장 중 이브이 계열이 10장인데 작가가 전부 열 명으로 다르다고 세어 주신 점이 재밌어요.",
    "regTime": "2026-12-06T20:06:13+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224484504000",
@@ -12025,10 +12389,10 @@
    "contents": "정리 글 잘 봤습니다!!<br>개인적으로 풀세트 다 구매하고 싶었는데 <br>가격보니 출시 즉시 구매해야겠네요!",
    "regTime": "2026-12-05T18:25:37+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224483071151",
@@ -12039,10 +12403,10 @@
    "contents": "서울 TCG CON은 믿고 거르셔도 됩니다....",
    "regTime": "2026-12-05T00:22:53+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224497873784",
@@ -12053,10 +12417,10 @@
    "contents": "이브이 만능의 포켓몬!<br>하지만 이브이일 때가 가장 귀여운~",
    "regTime": "2026-12-04T02:32:51+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224497873784",
@@ -12067,10 +12431,10 @@
    "contents": "이브이 진화 정리 글 잘 봤습니다!<br>항상 꾸준히 올려주시는 글 잘 보다가<br>오늘은 특히 제가 젤 좋아하는 이브이 시리즈여서 <br>더 재밌게 봤습니다!<br>새로운 정보도 많이 알고 갑니다 :)",
    "regTime": "2026-12-03T23:01:32+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502382976",
@@ -12081,10 +12445,10 @@
    "contents": "미니리그 3번과 카드샵 대회 2번을 채우면 발매 당일 구매권이 생긴다는 점이 눈에 띄네요. 종료일이 안 적혀 있다고 짚어 주신 것도 도움 됐어요!",
    "regTime": "2026-12-03T14:06:33+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224502382976",
@@ -12109,10 +12473,10 @@
    "contents": "싸리용 뽑으려고 열심히 박스 샀지만 실패한 경험이 떠오르네요... 보이면 재도전 해야겠어요 ㅎㅎ 정리 너무 잘되어있네요",
    "regTime": "2026-12-02T20:45:16+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494927439",
@@ -12123,10 +12487,10 @@
    "contents": "후.. 메가개굴닌자 구하기 너무 힘들어요..ㅠㅠ 메가 드레캄 뽑고 실망이 컸던 기억나네요ㅠㅠ",
    "regTime": "2026-12-01T20:16:09+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224499458102",
@@ -12151,10 +12515,10 @@
    "contents": "방향제 너무 귀여운데요 ㅋㅋㅋㅋ<br>하나 살까봐요!!!",
    "regTime": "2026-11-30T23:26:04+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494921825",
@@ -12165,10 +12529,10 @@
    "contents": "방향제는 생각치도 못했는데,,, 고라파덕 넘 졸귀네요",
    "regTime": "2026-11-30T14:53:44+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494918051",
@@ -12179,10 +12543,10 @@
    "contents": "11월에 새로운 카드팩이 나왔네요. 엠라이트가 진짜 예쁘네요~",
    "regTime": "2026-11-29T23:21:38+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224484504000",
@@ -12193,10 +12557,10 @@
    "contents": "세트 하나에 프로모 3장과 확장팩 2팩이 들어가서 12,000원이면 구성이 알차네요. 스탠드까지 있어서 지방별로 모으고 싶어져요.",
    "regTime": "2026-11-29T18:04:11+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494915374",
@@ -12207,10 +12571,10 @@
    "contents": "메타몽 파자마 정리 잘 보고 갑니다! 민트 잠만보 무늬가 제일 귀엽네요. 담요가 품절이라 아쉽지만 안대랑 파자마 색 맞추면 세트 느낌 날 것 같아요. 키즈 라인까지 가격·사이즈 정리해 주셔서 선물 고를 때 참고하기 좋네요. 담요 재입고 소식도 기다릴게요!",
    "regTime": "2026-11-29T10:13:49+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224483079810",
@@ -12221,10 +12585,10 @@
    "contents": "포켓몬 30주년 카드 모으는 분들 엄청 많던데..!<br>갠적으로 이상해씨로 30주년 카드 출시했다면<br>아주 전투적으로 구매했을지도 모르겠네요 ㅎㅎㅎ",
    "regTime": "2026-11-28T09:22:27+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494809289",
@@ -12249,10 +12613,10 @@
    "contents": "응모 순서는 결과에 영향이 없다는 점 덕분에 마감 날짜만 챙기면 되겠네요. 정리 감사해요!",
    "regTime": "2026-11-27T22:00:41+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494809289",
@@ -12263,10 +12627,10 @@
    "contents": "에브이랑 블래키 조합이라니 벌써 기대돼요.<br>당첨 소식까지 기다려봐야겠네요 ㅎㅎ",
    "regTime": "2026-11-27T20:10:40+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224494809289",
@@ -12277,10 +12641,10 @@
    "contents": "에브이 블래키 박스가 반반으로 갈린 디자인이 예쁘네요, 추첨 일정 정리 잘 봤습니다-!",
    "regTime": "2026-11-27T18:40:21+0900",
    "mine": false,
-   "replyCount": 0,
+   "replyCount": 1,
    "deleted": false,
    "secret": false,
-   "unanswered": true
+   "unanswered": false
   },
   {
    "logNo": "224483065715",
@@ -12715,370 +13079,6 @@
    "deleted": false,
    "secret": false,
    "unanswered": false
-  },
-  {
-   "logNo": "224473978926",
-   "commentNo": "910842233480020045",
-   "parentCommentNo": "910739035197014157",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "메타몽 담요는 사진보다 실물이 더 커 보일 듯요. 영화관 가시는 날 원하시는 구성 남아 있으면 좋겠습니다",
-   "regTime": "2026-11-18T12:32:13+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224473983219",
-   "commentNo": "910842219689148426",
-   "parentCommentNo": "910834675914637708",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "개굴닌자는 네 버전 모아놓고 봐야 차이가 보이더라구요. 그 비교 재밌게 봐주셔서 정리한 보람 있습니다",
-   "regTime": "2026-11-18T12:32:02+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224473983219",
-   "commentNo": "910834675914637708",
-   "parentCommentNo": "910834675914637708",
-   "replyLevel": 1,
-   "userName": "호군",
-   "contents": "메가개굴닌자 네 버전 한 줄로 비교한 거 재밌게 봤어요. 잘 봤습니다-!",
-   "regTime": "2026-11-18T10:34:56+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224473978926",
-   "commentNo": "910739035197014157",
-   "parentCommentNo": "910739035197014157",
-   "replyLevel": 1,
-   "userName": "호군",
-   "contents": "메타몽 쿠션담요가 생각보다 크네요. 판매 영화관 수와 콤보 구성까지 정리해 주셔서 영화 보러 갈 때 참고하겠습니다.",
-   "regTime": "2026-11-17T09:50:23+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470003609",
-   "commentNo": "910693071161655542",
-   "parentCommentNo": "910693071161655542",
-   "replyLevel": 1,
-   "userName": "분홍곰돌",
-   "contents": "뮤카드 멋지네요!! 왜 좋아하시는지 알 것 같아요 ㅎㅎㅎ 자꾸 눈길이 가는 매력이 있네요 😊",
-   "regTime": "2026-11-16T21:56:56+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470003609",
-   "commentNo": "910686038404366554",
-   "parentCommentNo": "910686038404366554",
-   "replyLevel": 1,
-   "userName": "dnjsrudvv",
-   "contents": "뮤카트 엄청 귀여워요!! 좋아하는 이유가 있었네요 ㅎㅎㅎㅎ",
-   "regTime": "2026-11-16T20:07:46+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224478848643",
-   "commentNo": "910671129415254131",
-   "parentCommentNo": "910671129415254131",
-   "replyLevel": 1,
-   "userName": "호군",
-   "contents": "첫 그레이딩 30% 할인이랑 쿠폰을 같이 쓸 수 없다는 점은 미리 알아두면 좋겠네요. 11월 30일까지라 등급 맡길까 고민하던 분들께 딱 필요한 정리입니다.",
-   "regTime": "2026-11-16T16:16:20+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224465665687",
-   "commentNo": "910668384746602743",
-   "parentCommentNo": "910607830891888810",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "꼬부기 쪽 생김새가 반칙이죠 ㅎㅎ 책상에 올려두면 눈이 자꾸 갈 것 같아요",
-   "regTime": "2026-11-16T15:33:44+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469987148",
-   "commentNo": "910668374160179394",
-   "parentCommentNo": "910466016239157389",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "그쵸 자판기가 요즘 꽤 늘긴 했죠 ㅎㅎ 타임스퀘어는 2대라 지나가다 들르기 좋아요",
-   "regTime": "2026-11-16T15:33:34+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469991846",
-   "commentNo": "910668361459826812",
-   "parentCommentNo": "910623075022667791",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "피카츄 쪽이 2만원대까지 내려온 건 저도 좀 의외였어요 ㅎㅎ 챙겨봐 주셔서 힘나네요. 숫자 움직이면 다시 맞춰 올려볼게요",
-   "regTime": "2026-11-16T15:33:23+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469995613",
-   "commentNo": "910668350034542675",
-   "parentCommentNo": "910563941795496050",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "리자몽은 다섯 종이라 번호 헷갈리기 쉬운 쪽이죠 ㅎㅎ 호군님도 다음 글 맘에 드셨으면 좋겠어요",
-   "regTime": "2026-11-16T15:33:13+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224478024934",
-   "commentNo": "910668333005668670",
-   "parentCommentNo": "910589549145489421",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "매장 이름 걸고 나가시는 거면 더 떨리실 것 같네요 ㅎㅎ 예약이 17일 18시에 열리니까 자리 꼭 잡으셨으면 좋겠어요",
-   "regTime": "2026-11-16T15:32:57+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469999121",
-   "commentNo": "910668322956116255",
-   "parentCommentNo": "910658824048738414",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "원피스는 한글판도 꾸준히 나와서 부스터만 19종까지 왔죠 ㅎㅎ 주변에 입문하신 분 늘었다는 얘기 저도 자주 듣네요. 원피스 쪽도 재밌게 보셨으면 좋겠어요",
-   "regTime": "2026-11-16T15:32:47+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470001774",
-   "commentNo": "910668311665049815",
-   "parentCommentNo": "910656966240501929",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "탑로더째로 꽂으실 거면 탑로더 전용 바인더가 훨씬 편해요. 맨장은 70x96 포켓이면 딱 맞고요 ㅎㅎ 잘 정리하셨으면 좋겠어요",
-   "regTime": "2026-11-16T15:32:37+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470001774",
-   "commentNo": "910668299501568153",
-   "parentCommentNo": "910658062161805487",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "확실히 입문하시는 분들이 늘긴 했죠. 보관 쪽은 처음에 제일 헤매는 부분이라 정리해봤어요 ㅎㅎ",
-   "regTime": "2026-11-16T15:32:26+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469999121",
-   "commentNo": "910658824048738414",
-   "parentCommentNo": "910658824048738414",
-   "replyLevel": 1,
-   "userName": "네코료코",
-   "contents": "요즘 카드팩 모으는 취미생활 하시는 분들 주변에도 많아진것 같아요.<br>카드팩이 정식으로 한국에도 출시 되는군요~",
-   "regTime": "2026-11-16T13:05:20+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470001774",
-   "commentNo": "910658062161805487",
-   "parentCommentNo": "910658062161805487",
-   "replyLevel": 1,
-   "userName": "네코료코",
-   "contents": "요즘 포켓몬카드 많이 하시는것 같은데 이런 정보 좋네요~",
-   "regTime": "2026-11-16T12:53:31+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224470001774",
-   "commentNo": "910656966240501929",
-   "parentCommentNo": "910656966240501929",
-   "replyLevel": 1,
-   "userName": "비원B1",
-   "contents": "오! 탑로더에 담은 카드들도 어케 이쁘게 보관하나 고민하고 있었는데 바인더 정보 넘 좋네요 ㅎㅎ",
-   "regTime": "2026-11-16T12:36:31+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469991846",
-   "commentNo": "910623075022667791",
-   "parentCommentNo": "910623075022667791",
-   "replyLevel": 1,
-   "userName": "킹빅",
-   "contents": "30주년 SAR 시세를 직접 맞춰 보셨다니 박스 시세가 떨어진 흐름도 흥미롭네요 ^^",
-   "regTime": "2026-11-16T03:50:26+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224465665687",
-   "commentNo": "910607830891888810",
-   "parentCommentNo": "910607830891888810",
-   "replyLevel": 1,
-   "userName": "오다크",
-   "contents": "가습기들이 귀엽네요. ㅎㅎ",
-   "regTime": "2026-11-15T23:53:49+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224478024934",
-   "commentNo": "910589549145489421",
-   "parentCommentNo": "910589549145489421",
-   "replyLevel": 1,
-   "userName": "대원사무기 이 대표",
-   "contents": "안녕하세요<br>매장 이름 걸고 나가는 대회라니 정말 설레네요 저도 화요일 예약 꼭 성공해서 친구들이랑 응원하러 가야겠어요ㅎㅎ <br>",
-   "regTime": "2026-11-15T19:10:03+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469995613",
-   "commentNo": "910563941795496050",
-   "parentCommentNo": "910563941795496050",
-   "replyLevel": 1,
-   "userName": "호군",
-   "contents": "포스팅 잘 봤습니다. 좋은 하루 보내세요.",
-   "regTime": "2026-11-15T12:32:35+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224469987148",
-   "commentNo": "910466016239157389",
-   "parentCommentNo": "910466016239157389",
-   "replyLevel": 1,
-   "userName": "레어카드",
-   "contents": "요즘 자판기로도 카드팩 살 수 있는 거 같더라고요! 진짜 인기가 많아지고 있는게 느껴져요!",
-   "regTime": "2026-11-14T11:12:35+0900",
-   "mine": false,
-   "replyCount": 1,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224465661513",
-   "commentNo": "910297214645960850",
-   "parentCommentNo": "910249121212792874",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "꼼꼼히 봐주셨네요. 아트박스는 공식 목록에 아예 없어서 그 구분이 제일 헷갈리죠. 온라인몰도 보관 용품만 3건이라 팩 찾으시면 매장 전화가 빠를 거예요",
-   "regTime": "2026-11-12T15:32:26+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224465661513",
-   "commentNo": "910297200502767687",
-   "parentCommentNo": "910270491174895757",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "어나더님 반갑습니다. 다음 글도 맘에 드셨으면 좋겠습니다",
-   "regTime": "2026-11-12T15:32:12+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
-  },
-  {
-   "logNo": "224465663162",
-   "commentNo": "910297189278810121",
-   "parentCommentNo": "910273716443676865",
-   "replyLevel": 2,
-   "userName": "고몽이",
-   "contents": "그렇게 봐주셨다니 힘이 납니다. 광진구는 자판기가 두 대뿐이라 품절이면 근처 카드샵 쪽이 편하실 거예요. 원하시는 거 꼭 구하셨으면 좋겠습니다",
-   "regTime": "2026-11-12T15:32:02+0900",
-   "mine": true,
-   "replyCount": 0,
-   "deleted": false,
-   "secret": false,
-   "unanswered": false
   }
  ],
  "stats": {
@@ -13191,23 +13191,23 @@
   ],
   "today": {
    "date": "2026-12-23",
-   "utime": "2026-12-23T21:23:22",
+   "utime": "2026-12-23T21:28:22",
    "dashboard": {
-    "dailyComment": 1,
+    "dailyComment": 27,
     "dailyPlayCount": "0",
-    "dailyCv": 850,
+    "dailyCv": 855,
     "dailyLike": 10,
-    "dailyCommentUtime": "2026-12-23T21:23:22",
-    "dailyRelationDeltaUtime": "2026-12-23T21:23:22",
+    "dailyCommentUtime": "2026-12-23T21:28:22",
+    "dailyRelationDeltaUtime": "2026-12-23T21:28:22",
     "dailyRelationDelta": 0,
     "isToday": true,
-    "dailyLikeUtime": "2026-12-23T21:23:22",
-    "dailyCvUtime": "2026-12-23T21:23:22"
+    "dailyLikeUtime": "2026-12-23T21:28:22",
+    "dailyCvUtime": "2026-12-23T21:28:22"
    },
    "dailyCv": [
     {
      "date": "2026-12-23",
-     "cv": 850
+     "cv": 855
     },
     {
      "date": "2026-12-22",
@@ -49488,7 +49488,7 @@
    "mediaEnabled": true,
    "approvedAt": "2026-10-05T02:50:13.000Z",
    "report": {
-    "at": "2026-12-23T12:23:34.917Z",
+    "at": "2026-12-23T12:28:29.346Z",
     "dataThrough": "2026-12-22",
     "start": "2026-11-23",
     "yesterday": {
@@ -50020,17 +50020,17 @@
    "selectionMonth": 2,
    "betaEnds": "2026-12"
   },
-  "at": "2026-12-23T12:23:51.374Z"
+  "at": "2026-12-23T12:28:35.910Z"
  },
  "loginOk": true,
  "preflight": "ok",
  "indexing": {
-  "at": "2026-12-23T12:24:12.555Z",
-  "checked": 16,
-  "indexed": 280,
+  "at": "2026-12-23T12:29:17.279Z",
+  "checked": 14,
+  "indexed": 284,
   "notIndexed": 22,
-  "unknown": 5,
-  "ratio48": 92.7,
+  "unknown": 1,
+  "ratio48": 92.8,
   "missing48": [
    {
     "logNo": "224431137457",
@@ -50039,7 +50039,7 @@
     "game": "포켓몬",
     "ageH": 1886,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:24.017Z",
+    "checkedAt": "2026-12-23T12:29:10.674Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50050,7 +50050,7 @@
     "game": "리프트바운드",
     "ageH": 1881,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:27.174Z",
+    "checkedAt": "2026-12-23T12:29:13.874Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50061,7 +50061,7 @@
     "game": "포켓몬",
     "ageH": 1874,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:20.399Z",
+    "checkedAt": "2026-12-23T12:29:07.288Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50072,7 +50072,7 @@
     "game": "포켓몬",
     "ageH": 1857,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:16.906Z",
+    "checkedAt": "2026-12-23T12:29:03.719Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50083,7 +50083,7 @@
     "game": "포켓몬",
     "ageH": 1850,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:13.608Z",
+    "checkedAt": "2026-12-23T12:29:00.250Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50094,7 +50094,7 @@
     "game": "포켓몬",
     "ageH": 1847,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:06.608Z",
+    "checkedAt": "2026-12-23T12:28:53.082Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50215,7 +50215,7 @@
     "game": "포켓몬",
     "ageH": 1754,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:30.691Z",
+    "checkedAt": "2026-12-23T12:29:17.270Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50237,7 +50237,7 @@
     "game": "포켓몬",
     "ageH": 1320,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:10.195Z",
+    "checkedAt": "2026-12-23T12:28:56.749Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    },
@@ -50270,7 +50270,7 @@
     "game": "서브컬쳐",
     "ageH": 321,
     "indexed": false,
-    "checkedAt": "2026-12-14T23:01:03.259Z",
+    "checkedAt": "2026-12-23T12:28:49.684Z",
     "firstIndexedAt": null,
     "lastIndexedAt": null
    }
@@ -50278,7 +50278,7 @@
   "dropped": []
  },
  "perf": {
-  "at": "2026-12-23T12:24:12.579Z",
+  "at": "2026-12-23T12:29:17.302Z",
   "rpm7": 879,
   "logDays": 57,
   "base7Date": "2026-12-15",
@@ -50298,7 +50298,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "top"
    },
    {
@@ -50309,7 +50309,7 @@
     "keyword": "닌텐도 스위치2 발매 예정 게임",
     "ageD": 3,
     "views": 357,
-    "perDay": 115.9,
+    "perDay": 115.8,
     "v7": 357,
     "v7src": "new",
     "est7": 342,
@@ -50352,7 +50352,7 @@
     "mBest": 17,
     "pcBlog": null,
     "indexed": true,
-    "comments": 3,
+    "comments": 4,
     "grade": "top"
    },
    {
@@ -50424,7 +50424,7 @@
     "mBest": 5,
     "pcBlog": null,
     "indexed": true,
-    "comments": 2,
+    "comments": 4,
     "grade": "top"
    },
    {
@@ -50435,7 +50435,7 @@
     "keyword": "포켓몬카드 이마트 디지털그랩 (이슈)(홈판)",
     "ageD": 19,
     "views": 1627,
-    "perDay": 83.8,
+    "perDay": 83.7,
     "v7": 180,
     "v7src": "log",
     "est7": 92,
@@ -50470,9 +50470,9 @@
     "game": "포켓몬",
     "keyword": "포켓몬카드 박스 인기순위",
     "ageD": 47,
-    "views": 791,
+    "views": 793,
     "perDay": 16.7,
-    "v7": 165,
+    "v7": 167,
     "v7src": "log",
     "est7": 101,
     "mBest": 3,
@@ -50525,7 +50525,7 @@
     "keyword": "열풍의아레나 SAR",
     "ageD": 4,
     "views": 113,
-    "perDay": 25.9,
+    "perDay": 25.8,
     "v7": 113,
     "v7src": "new",
     "est7": 107,
@@ -50579,7 +50579,7 @@
     "keyword": "포켓몬카드 서치팩",
     "ageD": 84,
     "views": 2257,
-    "perDay": 26.8,
+    "perDay": 26.7,
     "v7": 104,
     "v7src": "log",
     "est7": 91,
@@ -50676,7 +50676,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "top"
    },
    {
@@ -50729,7 +50729,7 @@
     "est7": 71,
     "mBest": null,
     "pcBlog": null,
-    "indexed": null,
+    "indexed": true,
     "comments": 0,
     "grade": "top"
    },
@@ -50765,7 +50765,7 @@
     "est7": 70,
     "mBest": null,
     "pcBlog": null,
-    "indexed": null,
+    "indexed": true,
     "comments": 0,
     "grade": "top"
    },
@@ -50874,7 +50874,7 @@
     "mBest": 5,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "top"
    },
    {
@@ -51082,11 +51082,11 @@
     "game": "포켓몬",
     "keyword": "경산 포켓몬카드",
     "ageD": 30,
-    "views": 264,
+    "views": 265,
     "perDay": 8.8,
-    "v7": 52,
+    "v7": 53,
     "v7src": "log",
-    "est7": 46,
+    "est7": 47,
     "mBest": 1,
     "pcBlog": null,
     "indexed": true,
@@ -51137,7 +51137,7 @@
     "keyword": "귀멸의 칼날 순서",
     "ageD": 4,
     "views": 45,
-    "perDay": 11.1,
+    "perDay": 11,
     "v7": 45,
     "v7src": "new",
     "est7": 40,
@@ -51432,7 +51432,7 @@
     "mBest": 4,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -51450,7 +51450,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 2,
+    "comments": 4,
     "grade": "mid"
    },
    {
@@ -51569,7 +51569,7 @@
     "keyword": "CU 포켓몬카드 30주년",
     "ageD": 65,
     "views": 4511,
-    "perDay": 69.9,
+    "perDay": 69.8,
     "v7": 31,
     "v7src": "log",
     "est7": 27,
@@ -51611,7 +51611,7 @@
     "est7": 27,
     "mBest": null,
     "pcBlog": null,
-    "indexed": null,
+    "indexed": true,
     "comments": 0,
     "grade": "mid"
    },
@@ -51882,7 +51882,7 @@
     "mBest": 12,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -52224,7 +52224,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -52260,7 +52260,7 @@
     "mBest": 6,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -52512,7 +52512,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -52732,6 +52732,24 @@
     "grade": "mid"
    },
    {
+    "logNo": "224494921825",
+    "no": 238,
+    "title": "포켓몬 방향제 추천 3종, 차량용 피카츄 24,800원과 미니 비교",
+    "game": "포켓몬",
+    "keyword": "포켓몬 방향제 (구매형)",
+    "ageD": 23,
+    "views": 54,
+    "perDay": 2.3,
+    "v7": 15,
+    "v7src": "log",
+    "est7": 13,
+    "mBest": 1,
+    "pcBlog": null,
+    "indexed": true,
+    "comments": 4,
+    "grade": "mid"
+   },
+   {
     "logNo": "224497865929",
     "no": 246,
     "title": "포켓몬카드 변환의가면 SAR AR 카드 모음, 6장과 12장 도감",
@@ -52746,7 +52764,7 @@
     "mBest": 3,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -52858,24 +52876,6 @@
     "grade": "mid"
    },
    {
-    "logNo": "224494921825",
-    "no": 238,
-    "title": "포켓몬 방향제 추천 3종, 차량용 피카츄 24,800원과 미니 비교",
-    "game": "포켓몬",
-    "keyword": "포켓몬 방향제 (구매형)",
-    "ageD": 23,
-    "views": 53,
-    "perDay": 2.3,
-    "v7": 14,
-    "v7src": "log",
-    "est7": 12,
-    "mBest": 1,
-    "pcBlog": null,
-    "indexed": true,
-    "comments": 2,
-    "grade": "mid"
-   },
-   {
     "logNo": "224494926239",
     "no": 241,
     "title": "포켓몬 상성표 18타입 정리, 약점 2배를 공식 도감으로 확인한 표",
@@ -52908,7 +52908,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -53015,8 +53015,8 @@
     "est7": 11,
     "mBest": null,
     "pcBlog": null,
-    "indexed": null,
-    "comments": 1,
+    "indexed": true,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -53430,7 +53430,7 @@
     "mBest": 4,
     "pcBlog": null,
     "indexed": true,
-    "comments": 2,
+    "comments": 3,
     "grade": "mid"
    },
    {
@@ -53826,7 +53826,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 4,
+    "comments": 7,
     "grade": "mid"
    },
    {
@@ -53988,7 +53988,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -54330,7 +54330,7 @@
     "mBest": 1,
     "pcBlog": null,
     "indexed": true,
-    "comments": 1,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -55086,7 +55086,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": true,
-    "comments": 4,
+    "comments": 6,
     "grade": "low"
    },
    {
@@ -55971,8 +55971,8 @@
   "expandTotal": 2004
  },
  "homefeed": {
-  "at": "2026-12-23T12:24:14.777Z",
-  "baseline": 111,
+  "at": "2026-12-23T12:29:19.330Z",
+  "baseline": 47,
   "days": [
    {
     "date": "2026-12-23",
@@ -56031,7 +56031,7 @@
   {
    "level": "warn",
    "type": "index",
-   "title": "검색 미색인 22개 (발행 48시간+) · 48시간 색인율 92.7%",
+   "title": "검색 미색인 22개 (발행 48시간+) · 48시간 색인율 92.8%",
    "text": "#41 #44 #46 #54 #55 #56 #58 #59 #60 #61 #62 #63 외 10개",
    "note": "제목 검색(블로그탭) 기준, 수집 때마다 재확인. 글 수정·재발행은 하지 않음",
    "goto": "posts:색인 안 됨"
@@ -56039,7 +56039,7 @@
   {
    "level": "warn",
    "type": "comment",
-   "title": "미답변 댓글 43건",
+   "title": "미답변 댓글 17건",
    "text": "또 하나의 나: 저 햐보려고합니당 ㅎㅎ / 아딸엄마a김미: 창원 아트박스에 카드자판기 저번주에 봤어요.^^",
    "action": {
     "label": "답글 요청",
