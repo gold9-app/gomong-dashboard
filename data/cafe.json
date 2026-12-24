@@ -1,11 +1,11 @@
 {
- "collectedAt": "2026-12-23T23:01:31.059Z",
- "collectedAtText": "2026-12-24 08:01",
- "elapsedMs": 622,
+ "collectedAt": "2026-12-24T01:06:38.357Z",
+ "collectedAtText": "2026-12-24 10:06",
+ "elapsedMs": 516,
  "cafeName": "고몽이의 TCG 센터",
  "url": "https://cafe.naver.com/gurapaduck",
  "members": 5,
- "articles": 80,
+ "articles": 82,
  "grade": null,
  "pendingLevelUps": null,
  "todayAttendance": 0,
@@ -16,7 +16,7 @@
   "grade": "매니저",
   "mode": "매니저",
   "managerExpected": "2026-10-07",
-  "checkedAt": "2026-12-23 22:06",
+  "checkedAt": "2026-12-24 10:00",
   "becameManagerAt": "2026-10-06 10:01",
   "note": "rmarn99 계정. 2026-10-06 매니저 전환 완료. cafeAccountCheck(pg)가 매 회차 갱신."
  },
@@ -24,11 +24,47 @@
  "infoPlan": {
   "start": "2026-09-22",
   "target": 8,
-  "done": 44,
-  "thisWeek": 2,
+  "done": 46,
+  "thisWeek": 4,
   "reads": 234,
   "comments": 0,
   "posts": [
+   {
+    "articleId": 86,
+    "menuId": 14,
+    "menuName": "리프트바운드 정보·시세",
+    "title": "리프트바운드 득점 방법 2가지 표, 정복 점거와 최종 점수",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-24 10:05",
+    "ts": 1798074326420,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/86"
+   },
+   {
+    "articleId": 85,
+    "menuId": 18,
+    "menuName": "TCG 주간 시세",
+    "title": "포켓몬카드 30주년 시세 12월 4주차, 한글판 박스 10만원대",
+    "prefix": null,
+    "writer": "고몽이TCG",
+    "writerLevel": "매니저",
+    "mine": true,
+    "writeDate": "2026-12-24 10:05",
+    "ts": 1798074305587,
+    "commentCount": 0,
+    "readCount": 0,
+    "likeCount": 0,
+    "isNotice": false,
+    "hasImage": false,
+    "url": "https://cafe.naver.com/gurapaduck/85"
+   },
    {
     "articleId": 84,
     "menuId": 17,
@@ -208,46 +244,46 @@
     "isNotice": false,
     "hasImage": false,
     "url": "https://cafe.naver.com/gurapaduck/75"
-   },
-   {
-    "articleId": 74,
-    "menuId": 10,
-    "menuName": "포켓몬카드 정보·입문",
-    "title": "포켓몬카드 대전 준비 8단계 순서 표, 패 7장 프라이즈 6장",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-17 10:04",
-    "ts": 1794877460023,
-    "commentCount": 0,
-    "readCount": 1,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/74"
-   },
-   {
-    "articleId": 73,
-    "menuId": 16,
-    "menuName": "원피스카드 정보·시세",
-    "title": "원피스카드 카드 종류 4가지 표, 라이프는 리더에 적힌 수만큼",
-    "prefix": null,
-    "writer": "고몽이TCG",
-    "writerLevel": "매니저",
-    "mine": true,
-    "writeDate": "2026-11-17 10:03",
-    "ts": 1794877428003,
-    "commentCount": 0,
-    "readCount": 0,
-    "likeCount": 0,
-    "isNotice": false,
-    "hasImage": false,
-    "url": "https://cafe.naver.com/gurapaduck/73"
    }
   ]
  },
  "infoPosts": [
+  {
+   "articleId": 86,
+   "menuId": 14,
+   "menuName": "리프트바운드 정보·시세",
+   "title": "리프트바운드 득점 방법 2가지 표, 정복 점거와 최종 점수",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-24 10:05",
+   "ts": 1798074326420,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/86"
+  },
+  {
+   "articleId": 85,
+   "menuId": 18,
+   "menuName": "TCG 주간 시세",
+   "title": "포켓몬카드 30주년 시세 12월 4주차, 한글판 박스 10만원대",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-24 10:05",
+   "ts": 1798074305587,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/85"
+  },
   {
    "articleId": 84,
    "menuId": 17,
@@ -571,42 +607,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/67"
-  },
-  {
-   "articleId": 66,
-   "menuId": 12,
-   "menuName": "포켓몬카드 덱·룰·대회",
-   "title": "포켓몬카드 코리안리그 제한 시간 규정 표, 50분 3판 2선승",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-11-03 10:03",
-   "ts": 1793667800153,
-   "commentCount": 0,
-   "readCount": 3,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/66"
-  },
-  {
-   "articleId": 65,
-   "menuId": 16,
-   "menuName": "원피스카드 정보·시세",
-   "title": "원피스카드 턴 5페이즈 순서 표, 리프레시부터 엔드까지",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-11-03 10:02",
-   "ts": 1793667769230,
-   "commentCount": 0,
-   "readCount": 0,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/65"
   }
  ],
  "links": {
@@ -631,8 +631,8 @@
   {
    "menuId": 8,
    "name": "공지사항",
-   "count": 1,
-   "latest": "2026-09-19 23:49"
+   "count": 0,
+   "latest": null
   },
   {
    "menuId": 9,
@@ -667,8 +667,8 @@
   {
    "menuId": 14,
    "name": "리프트바운드 정보·시세",
-   "count": 5,
-   "latest": "2026-12-01 10:06"
+   "count": 6,
+   "latest": "2026-12-24 10:05"
   },
   {
    "menuId": 15,
@@ -691,8 +691,8 @@
   {
    "menuId": 18,
    "name": "TCG 주간 시세",
-   "count": 8,
-   "latest": "2026-12-03 10:06"
+   "count": 9,
+   "latest": "2026-12-24 10:05"
   },
   {
    "menuId": 19,
@@ -769,11 +769,47 @@
   {
    "menuId": 35,
    "name": "협력업체·제휴 안내",
-   "count": 1,
-   "latest": "2026-09-19 23:49"
+   "count": 0,
+   "latest": null
   }
  ],
  "recentArticles": [
+  {
+   "articleId": 86,
+   "menuId": 14,
+   "menuName": "리프트바운드 정보·시세",
+   "title": "리프트바운드 득점 방법 2가지 표, 정복 점거와 최종 점수",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-24 10:05",
+   "ts": 1798074326420,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/86"
+  },
+  {
+   "articleId": 85,
+   "menuId": 18,
+   "menuName": "TCG 주간 시세",
+   "title": "포켓몬카드 30주년 시세 12월 4주차, 한글판 박스 10만원대",
+   "prefix": null,
+   "writer": "고몽이TCG",
+   "writerLevel": "매니저",
+   "mine": true,
+   "writeDate": "2026-12-24 10:05",
+   "ts": 1798074305587,
+   "commentCount": 0,
+   "readCount": 0,
+   "likeCount": 0,
+   "isNotice": false,
+   "hasImage": false,
+   "url": "https://cafe.naver.com/gurapaduck/85"
+  },
   {
    "articleId": 84,
    "menuId": 17,
@@ -1277,42 +1313,6 @@
    "isNotice": false,
    "hasImage": false,
    "url": "https://cafe.naver.com/gurapaduck/57"
-  },
-  {
-   "articleId": 56,
-   "menuId": 16,
-   "menuName": "원피스카드 정보·시세",
-   "title": "원피스카드 카운터와 블로커 룰 표, 배틀 5단계 순서",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-15 10:05",
-   "ts": 1792026336390,
-   "commentCount": 0,
-   "readCount": 0,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/56"
-  },
-  {
-   "articleId": 55,
-   "menuId": 18,
-   "menuName": "TCG 주간 시세",
-   "title": "포켓몬카드 30주년 시세 10월 3주차, 일판 박스 25000엔",
-   "prefix": null,
-   "writer": "고몽이TCG",
-   "writerLevel": "매니저",
-   "mine": true,
-   "writeDate": "2026-10-15 10:05",
-   "ts": 1792026306977,
-   "commentCount": 0,
-   "readCount": 9,
-   "likeCount": 0,
-   "isNotice": false,
-   "hasImage": false,
-   "url": "https://cafe.naver.com/gurapaduck/55"
   }
  ],
  "unansweredQuestions": [],
@@ -1321,11 +1321,11 @@
  "newGreetings": [],
  "alerts": [],
  "counts": {
-  "notices": 1,
+  "notices": 0,
   "questions": 0,
   "trades": 0,
   "byMember": 2,
-  "infoPosts": 46
+  "infoPosts": 48
  },
  "errors": []
 }
